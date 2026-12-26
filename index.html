@@ -1,0 +1,2966 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المحامي علي كاضم لفتة | مستشار قانوني واستلام كافة الدعاوى</title>
+  <meta name="description" content="الموقع الرسمي للمحامي علي كاضم لفتة — استلام كافة الدعاوى الجنائية والمدنية والعقارية والأحوال الشخصية والتجارية، موسوعة القوانين العراقية، واستشارات قانونية مباشرة." />
+  <meta name="theme-color" content="#0B132B" />
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <style>
+    :root {
+      --navy-950: #070C1B;
+      --navy-900: #0B132B;
+      --navy-800: #132043;
+      --navy-700: #1C2E5C;
+      --gold-500: #C8A252;
+      --gold-400: #DFBD72;
+      --gold-300: #F2DB9F;
+      --gold-600: #9E7B32;
+      --bg-light: #F7F8FC;
+      --surface: #FFFFFF;
+      --text-main: #151B2E;
+      --text-muted: #5A647E;
+      --border-light: #E4E8F1;
+      --success: #16A34A;
+      --danger: #DC2626;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --shadow-sm: 0 6px 20px rgba(11, 19, 43, 0.06);
+      --shadow-md: 0 14px 36px rgba(11, 19, 43, 0.12);
+      --shadow-gold: 0 12px 32px rgba(200, 162, 82, 0.28);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: var(--bg-light);
+      color: var(--text-main);
+      line-height: 1.75;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .serif-title {
+      font-family: 'Cairo', sans-serif;
+      font-weight: 800;
+      line-height: 1.35;
+    }
+
+    .amiri {
+      font-family: 'Amiri', serif;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Legal News Ticker */
+    .top-ticker {
+      background: var(--navy-950);
+      color: #E8ECF7;
+      border-bottom: 1px solid rgba(200, 162, 82, 0.28);
+      font-size: 13px;
+      padding: 7px 0;
+    }
+    .ticker-wrap {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      overflow: hidden;
+    }
+    .ticker-label {
+      background: linear-gradient(135deg, var(--gold-500), var(--gold-600));
+      color: var(--navy-950);
+      font-weight: 800;
+      padding: 3px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+      font-size: 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .ticker-track {
+      flex: 1;
+      overflow: hidden;
+      position: relative;
+      height: 24px;
+    }
+    .ticker-items {
+      display: flex;
+      gap: 48px;
+      white-space: nowrap;
+      position: absolute;
+      animation: tickerMove 34s linear infinite;
+    }
+    .ticker-items:hover {
+      animation-play-state: paused;
+    }
+    .ticker-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: #DCE3F5;
+      cursor: pointer;
+    }
+    .ticker-item i {
+      color: var(--gold-400);
+      font-size: 11px;
+    }
+    @keyframes tickerMove {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(100%); }
+    }
+
+    /* Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background: rgba(11, 19, 43, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(200, 162, 82, 0.25);
+      transition: all 0.3s ease;
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 13px 0;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #fff;
+    }
+    .brand-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--gold-400), var(--gold-600));
+      color: var(--navy-950);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      box-shadow: var(--shadow-gold);
+      flex-shrink: 0;
+    }
+    .brand-text strong {
+      display: block;
+      font-size: 17px;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.2;
+    }
+    .brand-text span {
+      font-size: 11.5px;
+      color: var(--gold-300);
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      list-style: none;
+    }
+    .nav-links a {
+      color: #E2E8F7;
+      font-size: 14px;
+      font-weight: 600;
+      transition: color 0.2s;
+      position: relative;
+      padding: 4px 0;
+    }
+    .nav-links a:hover {
+      color: var(--gold-400);
+    }
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, var(--gold-400), var(--gold-600));
+      color: var(--navy-950) !important;
+      padding: 9px 18px;
+      border-radius: 10px;
+      font-weight: 800;
+      font-size: 13.5px;
+      box-shadow: var(--shadow-gold);
+      transition: transform 0.2s, filter 0.2s;
+      white-space: nowrap;
+    }
+    .nav-cta:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+    }
+    .menu-toggle {
+      display: none;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(200,162,82,0.35);
+      color: var(--gold-300);
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      font-size: 19px;
+      cursor: pointer;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      background: radial-gradient(circle at 18% 20%, rgba(200, 162, 82, 0.16), transparent 42%),
+                  radial-gradient(circle at 85% 75%, rgba(28, 46, 92, 0.65), transparent 50%),
+                  linear-gradient(135deg, var(--navy-950) 0%, var(--navy-900) 55%, var(--navy-800) 100%);
+      color: #fff;
+      padding: 58px 0 68px;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(223, 189, 114, 0.08) 1px, transparent 1px);
+      background-size: 28px 28px;
+      pointer-events: none;
+    }
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(200, 162, 82, 0.14);
+      border: 1px solid rgba(200, 162, 82, 0.45);
+      color: var(--gold-300);
+      padding: 7px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(32px, 4.4vw, 52px);
+      color: #fff;
+      margin-bottom: 12px;
+      letter-spacing: -0.3px;
+    }
+    .hero h1 span {
+      color: var(--gold-400);
+      display: block;
+      font-size: clamp(20px, 2.5vw, 28px);
+      margin-top: 6px;
+      font-weight: 700;
+    }
+    .hero-desc {
+      color: #D2DBEE;
+      font-size: 16.5px;
+      max-width: 600px;
+      margin-bottom: 26px;
+      line-height: 1.85;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+      margin-bottom: 26px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 13px 24px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 15px;
+      cursor: pointer;
+      border: none;
+      transition: all 0.22s ease;
+    }
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-400), var(--gold-600));
+      color: var(--navy-950);
+      box-shadow: var(--shadow-gold);
+    }
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.07);
+    }
+    .btn-whatsapp {
+      background: linear-gradient(135deg, #22C55E, #15803D);
+      color: #fff;
+      box-shadow: 0 10px 26px rgba(22, 163, 74, 0.3);
+    }
+    .btn-whatsapp:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+    }
+    .btn-outline-light {
+      background: rgba(255,255,255,0.06);
+      border: 1.5px solid rgba(223, 189, 114, 0.5);
+      color: #fff;
+    }
+    .btn-outline-light:hover {
+      background: rgba(223, 189, 114, 0.16);
+    }
+    .hero-phone-strip {
+      display: inline-flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.12);
+      padding: 12px 18px;
+      border-radius: 14px;
+    }
+    .hero-phone-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      color: #E6ECF8;
+    }
+    .hero-phone-item i {
+      color: var(--gold-400);
+      font-size: 17px;
+    }
+    .phone-ltr {
+      direction: ltr;
+      unicode-bidi: embed;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      color: var(--gold-300);
+    }
+
+    /* Primary Lawyer Portrait Card */
+    .hero-portrait-wrap {
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+    .portrait-frame {
+      position: relative;
+      width: 100%;
+      max-width: 410px;
+      border-radius: 26px;
+      padding: 10px;
+      background: linear-gradient(145deg, rgba(223, 189, 114, 0.75), rgba(200, 162, 82, 0.15), rgba(223, 189, 114, 0.65));
+      box-shadow: 0 28px 65px rgba(0, 0, 0, 0.5);
+    }
+    .portrait-inner {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      background: var(--navy-950);
+      aspect-ratio: 3 / 4;
+    }
+    .portrait-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 34%;
+      transition: transform 0.6s ease;
+    }
+    .portrait-frame:hover .portrait-inner img {
+      transform: scale(1.03);
+    }
+    .portrait-overlay {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 22px 18px 16px;
+      background: linear-gradient(to top, rgba(7, 12, 27, 0.96) 0%, rgba(7, 12, 27, 0.68) 65%, transparent 100%);
+      text-align: center;
+    }
+    .portrait-overlay h3 {
+      color: #fff;
+      font-size: 20px;
+      margin-bottom: 2px;
+    }
+    .portrait-overlay p {
+      color: var(--gold-300);
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    .portrait-direct-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(34, 197, 94, 0.2);
+      border: 1px solid rgba(34, 197, 94, 0.6);
+      color: #BBF7D0;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+    .portrait-direct-btn:hover {
+      background: #16A34A;
+      color: #fff;
+    }
+    .portrait-status {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: rgba(7, 12, 27, 0.84);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(223, 189, 114, 0.55);
+      color: #fff;
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      z-index: 3;
+    }
+    .pulse-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #22C55E;
+      box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7);
+      animation: pulse 1.8s infinite;
+    }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); }
+      70% { box-shadow: 0 0 0 9px rgba(34, 197, 94, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+    }
+
+    /* Stats Strip */
+    .stats-bar {
+      margin-top: -32px;
+      position: relative;
+      z-index: 10;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      background: var(--surface);
+      padding: 24px;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border-light);
+    }
+    .stat-box {
+      text-align: center;
+      padding: 8px 10px;
+      border-left: 1px solid var(--border-light);
+    }
+    .stat-box:last-child {
+      border-left: none;
+    }
+    .stat-num {
+      font-size: 30px;
+      font-weight: 900;
+      color: var(--navy-900);
+      line-height: 1.1;
+    }
+    .stat-num span {
+      color: var(--gold-600);
+    }
+    .stat-label {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-top: 4px;
+    }
+
+    /* Sections General */
+    section.sec {
+      padding: 74px 0;
+    }
+    section.sec-dark {
+      background: linear-gradient(135deg, var(--navy-950), var(--navy-900));
+      color: #fff;
+    }
+    section.sec-white {
+      background: var(--surface);
+    }
+    .sec-head {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 44px;
+    }
+    .sec-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: var(--gold-600);
+      background: rgba(200, 162, 82, 0.14);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    .sec-dark .sec-kicker {
+      color: var(--gold-300);
+      background: rgba(200, 162, 82, 0.18);
+    }
+    .sec-head h2 {
+      font-size: clamp(25px, 3.3vw, 36px);
+      margin-bottom: 10px;
+    }
+    .sec-head p {
+      color: var(--text-muted);
+      font-size: 15.5px;
+    }
+    .sec-dark .sec-head p {
+      color: #C7D2E9;
+    }
+
+    /* About Section */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 42px;
+      align-items: center;
+    }
+    .about-photo-card {
+      position: relative;
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      border: 3px solid var(--gold-400);
+      aspect-ratio: 4 / 5;
+      background: var(--navy-900);
+    }
+    .about-photo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+    }
+    .about-badge-float {
+      position: absolute;
+      bottom: 16px;
+      left: 16px;
+      right: 16px;
+      background: rgba(11, 19, 43, 0.9);
+      color: #fff;
+      padding: 13px 16px;
+      border-radius: 14px;
+      border: 1px solid rgba(200, 162, 82, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .about-points {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin: 24px 0 28px;
+    }
+    .about-point {
+      background: var(--bg-light);
+      border: 1px solid var(--border-light);
+      padding: 14px;
+      border-radius: 13px;
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+    }
+    .about-point i {
+      color: var(--gold-600);
+      font-size: 18px;
+      margin-top: 3px;
+    }
+    .about-point strong {
+      display: block;
+      font-size: 14.5px;
+      margin-bottom: 2px;
+    }
+    .about-point span {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* Practice Areas Grid */
+    .cards-grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+    .cards-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .cards-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+    .practice-card {
+      background: var(--surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 24px 20px;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.25s ease;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .practice-card::top {
+      content: "";
+    }
+    .practice-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--gold-500);
+      box-shadow: var(--shadow-md);
+    }
+    .practice-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(11,19,43,0.95), rgba(28,46,92,0.95));
+      color: var(--gold-400);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      margin-bottom: 16px;
+    }
+    .practice-card h3 {
+      font-size: 17px;
+      margin-bottom: 8px;
+      color: var(--navy-900);
+    }
+    .practice-card p {
+      font-size: 13.8px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      flex: 1;
+    }
+    .card-link {
+      color: var(--gold-600);
+      font-weight: 800;
+      font-size: 13.5px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .card-link:hover {
+      color: var(--navy-900);
+    }
+
+    /* Laws Encyclopedia */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 26px;
+    }
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .pill {
+      border: 1px solid var(--border-light);
+      background: var(--surface);
+      color: var(--text-main);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .pill.active, .pill:hover {
+      background: var(--navy-900);
+      color: var(--gold-300);
+      border-color: var(--navy-900);
+    }
+    .search-box {
+      position: relative;
+      min-width: 260px;
+      flex: 0 1 320px;
+    }
+    .search-box input {
+      width: 100%;
+      padding: 10px 38px 10px 14px;
+      border: 1.5px solid var(--border-light);
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+      background: var(--surface);
+    }
+    .search-box input:focus {
+      border-color: var(--gold-500);
+    }
+    .search-box i {
+      position: absolute;
+      right: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+    }
+    .law-card {
+      background: var(--surface);
+      border: 1px solid var(--border-light);
+      border-right: 4px solid var(--gold-500);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .law-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .law-cat {
+      background: rgba(11, 19, 43, 0.08);
+      color: var(--navy-900);
+      padding: 3px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .law-source {
+      font-size: 12.5px;
+      color: var(--gold-600);
+      font-weight: 700;
+    }
+    .law-card h3 {
+      font-size: 17px;
+      color: var(--navy-900);
+    }
+    .law-card p {
+      font-size: 14px;
+      color: #36415C;
+    }
+    .law-advice {
+      background: #FFFBF0;
+      border: 1px solid #F2DFB0;
+      border-radius: 10px;
+      padding: 10px 13px;
+      font-size: 13.2px;
+      color: #5C4410;
+    }
+    .law-advice strong {
+      color: #876315;
+    }
+
+    /* Interactive Appeals Deadline Tool */
+    .tool-box {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(200, 162, 82, 0.35);
+      border-radius: var(--radius-lg);
+      padding: 30px;
+      max-width: 920px;
+      margin: 0 auto;
+    }
+    .tool-tabs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+    .tool-tab {
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.16);
+      color: #E2E8F7;
+      padding: 12px 10px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .tool-tab.active, .tool-tab:hover {
+      background: linear-gradient(135deg, var(--gold-400), var(--gold-600));
+      color: var(--navy-950);
+      border-color: transparent;
+    }
+    .tool-result {
+      background: rgba(7, 12, 27, 0.65);
+      border: 1px solid rgba(223, 189, 114, 0.28);
+      border-radius: 16px;
+      padding: 22px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .tool-stat {
+      background: rgba(255,255,255,0.04);
+      padding: 15px;
+      border-radius: 12px;
+      border-right: 3px solid var(--gold-400);
+    }
+    .tool-stat small {
+      display: block;
+      color: var(--gold-300);
+      font-size: 12.5px;
+      margin-bottom: 4px;
+    }
+    .tool-stat strong {
+      font-size: 16px;
+      color: #fff;
+    }
+
+    /* Articles / News / Videos / Gallery */
+    .article-card {
+      background: var(--surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .article-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+    }
+    .article-thumb {
+      position: relative;
+      height: 210px;
+      overflow: hidden;
+      background: var(--navy-900);
+    }
+    .article-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 25%;
+      transition: transform 0.4s;
+    }
+    .article-card:hover .article-thumb img {
+      transform: scale(1.05);
+    }
+    .article-badge {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: rgba(11, 19, 43, 0.88);
+      color: var(--gold-300);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      border: 1px solid rgba(200,162,82,0.45);
+    }
+    .article-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .article-meta {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      display: flex;
+      gap: 14px;
+      margin-bottom: 8px;
+    }
+    .article-body h3 {
+      font-size: 17px;
+      color: var(--navy-900);
+      margin-bottom: 9px;
+    }
+    .article-body p {
+      font-size: 13.8px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      flex: 1;
+    }
+
+    /* News List */
+    .news-card {
+      background: var(--surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      box-shadow: var(--shadow-sm);
+    }
+    .news-date-box {
+      background: var(--navy-900);
+      color: var(--gold-300);
+      min-width: 78px;
+      padding: 10px 8px;
+      border-radius: 12px;
+      text-align: center;
+      font-size: 12px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .news-tag {
+      display: inline-block;
+      background: rgba(200, 162, 82, 0.16);
+      color: var(--gold-600);
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 800;
+      margin-bottom: 5px;
+    }
+
+    /* Video Card */
+    .video-play-btn {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(7, 12, 27, 0.45);
+      transition: background 0.2s;
+    }
+    .video-play-btn span {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold-400), var(--gold-600));
+      color: var(--navy-950);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      box-shadow: var(--shadow-gold);
+    }
+    .article-card:hover .video-play-btn {
+      background: rgba(7, 12, 27, 0.25);
+    }
+    .video-duration {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      background: rgba(7,12,27,0.85);
+      color: #fff;
+      padding: 2px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    /* Gallery Grid */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .gallery-item {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      aspect-ratio: 4 / 5;
+      background: var(--navy-900);
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      border: 2px solid transparent;
+      transition: all 0.25s;
+    }
+    .gallery-item:hover {
+      border-color: var(--gold-500);
+      transform: translateY(-4px);
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 25%;
+    }
+    .gallery-cap {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 18px 14px 12px;
+      background: linear-gradient(to top, rgba(7,12,27,0.92), transparent);
+      color: #fff;
+    }
+    .gallery-cap strong {
+      display: block;
+      font-size: 14.5px;
+    }
+    .gallery-cap small {
+      color: var(--gold-300);
+      font-size: 12px;
+    }
+
+    /* Case Intake Form */
+    .intake-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 32px;
+      align-items: start;
+    }
+    .contact-info-card {
+      background: linear-gradient(145deg, var(--navy-950), var(--navy-800));
+      color: #fff;
+      border-radius: var(--radius-lg);
+      padding: 30px;
+      border: 1px solid rgba(200, 162, 82, 0.35);
+    }
+    .contact-mini-lawyer {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      padding-bottom: 20px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+    .contact-mini-lawyer img {
+      width: 74px;
+      height: 74px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 22%;
+      border: 2.5px solid var(--gold-400);
+      flex-shrink: 0;
+    }
+    .info-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 13px;
+      margin-bottom: 16px;
+    }
+    .info-row i {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: rgba(200, 162, 82, 0.16);
+      color: var(--gold-400);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .intake-form-card {
+      background: var(--surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 30px;
+      box-shadow: var(--shadow-md);
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+    .form-group label {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--navy-900);
+    }
+    .form-group input, .form-group select, .form-group textarea {
+      padding: 11px 14px;
+      border: 1.5px solid var(--border-light);
+      border-radius: 11px;
+      font-family: inherit;
+      font-size: 14.5px;
+      outline: none;
+      background: #FAFBFD;
+      transition: border-color 0.2s;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      border-color: var(--gold-500);
+      background: #fff;
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border-light);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    .faq-q {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 18px 22px;
+      text-align: right;
+      font-family: inherit;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--navy-900);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+    }
+    .faq-q i {
+      color: var(--gold-600);
+      transition: transform 0.25s;
+    }
+    .faq-item.open .faq-q i {
+      transform: rotate(180deg);
+    }
+    .faq-a {
+      display: none;
+      padding: 0 22px 18px;
+      color: var(--text-muted);
+      font-size: 14.5px;
+      border-top: 1px solid #F0F2F7;
+      padding-top: 12px;
+    }
+    .faq-item.open .faq-a {
+      display: block;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy-950);
+      color: #CBD5E9;
+      padding: 54px 0 20px;
+      border-top: 2px solid rgba(200, 162, 82, 0.35);
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 32px;
+      padding-bottom: 34px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      font-size: 14px;
+    }
+    .footer-links a:hover {
+      color: var(--gold-400);
+    }
+    .footer-bottom {
+      padding-top: 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      text-align: center;
+    }
+    .footer-main-copy {
+      font-size: 13px;
+      color: #9AA7C4;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .admin-trigger-btn {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(200, 162, 82, 0.32);
+      color: var(--gold-300);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .admin-trigger-btn:hover {
+      background: rgba(200, 162, 82, 0.2);
+    }
+
+    /* Very small programmer credit & tiny WhatsApp button (without showing number) */
+    .dev-credit-row {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-size: 10px;
+      color: rgba(190, 200, 222, 0.58);
+      margin-top: 2px;
+      line-height: 1.2;
+    }
+    .dev-wa-tiny {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      font-size: 9px;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(34, 197, 94, 0.16);
+      border: 1px solid rgba(34, 197, 94, 0.38);
+      color: #86EFAC;
+      font-weight: 700;
+      transition: all 0.2s;
+    }
+    .dev-wa-tiny:hover {
+      background: #16A34A;
+      color: #fff;
+    }
+
+    /* Floating Lawyer Contact Buttons */
+    .floating-actions {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      z-index: 850;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .fab {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 24px;
+      box-shadow: 0 10px 26px rgba(0,0,0,0.28);
+      transition: transform 0.2s;
+    }
+    .fab:hover {
+      transform: scale(1.08);
+    }
+    .fab-wa {
+      background: linear-gradient(135deg, #25D366, #128C7E);
+    }
+    .fab-call {
+      background: linear-gradient(135deg, var(--gold-500), var(--gold-600));
+      color: var(--navy-950);
+      font-size: 20px;
+    }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(7, 12, 27, 0.78);
+      backdrop-filter: blur(6px);
+      z-index: 1200;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      overflow-y: auto;
+    }
+    .modal-backdrop.open {
+      display: flex;
+    }
+    .modal-box {
+      background: var(--surface);
+      border-radius: 20px;
+      width: 100%;
+      max-width: 780px;
+      max-height: 90vh;
+      overflow-y: auto;
+      box-shadow: 0 30px 80px rgba(0,0,0,0.45);
+      position: relative;
+      animation: modalIn 0.22s ease;
+    }
+    .modal-box.wide {
+      max-width: 1020px;
+    }
+    @keyframes modalIn {
+      from { opacity: 0; transform: translateY(14px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .modal-head {
+      padding: 18px 24px;
+      background: var(--navy-900);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 5;
+    }
+    .modal-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      border: 1px solid rgba(255,255,255,0.2);
+      background: rgba(255,255,255,0.08);
+      color: #fff;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    .modal-body {
+      padding: 24px;
+    }
+
+    /* Admin Panel UI */
+    .admin-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-light);
+    }
+    .admin-tab {
+      padding: 8px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border-light);
+      background: #F4F6FB;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .admin-tab.active {
+      background: var(--navy-900);
+      color: var(--gold-300);
+      border-color: var(--navy-900);
+    }
+    .admin-list-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 14px;
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      margin-bottom: 9px;
+      background: #FAFBFD;
+    }
+    .btn-sm {
+      padding: 6px 12px;
+      font-size: 12.5px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .btn-danger { background: #FEE2E2; color: #B91C1C; }
+    .btn-edit { background: #E0E7FF; color: #1E3A8A; }
+    .btn-primary { background: var(--navy-900); color: var(--gold-300); }
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: var(--navy-900);
+      color: #fff;
+      border: 1px solid var(--gold-400);
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 700;
+      z-index: 2000;
+      box-shadow: var(--shadow-md);
+      display: none;
+    }
+    .toast.show { display: block; }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .hero-grid, .about-grid, .intake-grid, .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-portrait-wrap {
+        order: -1;
+      }
+      .portrait-frame {
+        max-width: 330px;
+      }
+      .cards-grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .cards-grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .stat-box {
+        border-left: none;
+        border-bottom: 1px solid var(--border-light);
+      }
+      .tool-tabs {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .tool-result {
+        grid-template-columns: 1fr;
+      }
+      .menu-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--navy-950);
+        flex-direction: column;
+        padding: 18px 20px 24px;
+        border-bottom: 1px solid rgba(200,162,82,0.3);
+        align-items: stretch;
+        text-align: center;
+      }
+      .nav-links.open {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .cards-grid-4, .cards-grid-3, .cards-grid-2, .about-points, .form-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero {
+        padding: 36px 0 58px;
+      }
+      .hero-actions .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Breaking Legal News Ticker -->
+  <div class="top-ticker">
+    <div class="container ticker-wrap">
+      <span class="ticker-label"><i class="fa-solid fa-scale-balanced"></i> تحديثات قانونية</span>
+      <div class="ticker-track">
+        <div class="ticker-items" id="tickerItems"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <div class="brand-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+        <div class="brand-text">
+          <strong id="navLawyerName">المحامي علي كاضم لفتة</strong>
+          <span>للمحاماة والاستشارات القانونية واستلام الدعاوى</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="القائمة">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">الرئيسية</a></li>
+        <li><a href="#about">عن المحامي</a></li>
+        <li><a href="#services">التخصصات</a></li>
+        <li><a href="#laws">موسوعة القوانين</a></li>
+        <li><a href="#articles">المقالات</a></li>
+        <li><a href="#news">الأخبار</a></li>
+        <li><a href="#videos">الفيديوهات</a></li>
+        <li><a href="#gallery">الصور</a></li>
+        <li><a href="#intake" class="nav-cta"><i class="fa-solid fa-gavel"></i> أرسل قضيتك الآن</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-badge">
+          <i class="fa-solid fa-shield-halved"></i>
+          <span id="heroBadge">محامٍ ومستشار قانوني معتمد — استلام كافة الدعاوى</span>
+        </div>
+        <h1>
+          <span style="display:inline;font-size:inherit;color:#fff;margin:0;" id="heroLawyerName">المحامي علي كاضم لفتة</span>
+          <span>العدالة تبدأ بدفاعٍ قوي وقرارٍ قانوني سليم</span>
+        </h1>
+        <p class="hero-desc" id="heroSubtitle"></p>
+
+        <div class="hero-actions">
+          <a href="#intake" class="btn btn-gold">
+            <i class="fa-solid fa-file-signature"></i>
+            توكيل واستلام دعوى الآن
+          </a>
+          <a id="heroWaBtn" href="https://wa.me/9647711449905" target="_blank" rel="noopener" class="btn btn-whatsapp">
+            <i class="fa-brands fa-whatsapp"></i>
+            مراسلة المحامي واتساب
+          </a>
+          <a id="heroCallBtn" href="tel:+9647711449905" class="btn btn-outline-light">
+            <i class="fa-solid fa-phone-volume"></i>
+            اتصال مباشر
+          </a>
+        </div>
+
+        <div class="hero-phone-strip">
+          <div class="hero-phone-item">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <div style="font-size:11.5px;color:#A8B6D4;">الخط الساخن لاستلام الدعاوى</div>
+              <a id="heroPhoneText" href="tel:+9647711449905" class="phone-ltr">+9647711449905</a>
+            </div>
+          </div>
+          <div class="hero-phone-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <div style="font-size:11.5px;color:#A8B6D4;">نطاق الترافع</div>
+              <span style="font-weight:700;font-size:13.5px;">بغداد وكافة المحاكم العراقية</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Lawyer Portrait -->
+      <div class="hero-portrait-wrap">
+        <div class="portrait-frame">
+          <div class="portrait-status">
+            <span class="pulse-dot"></span>
+            متاح لاستلام الدعاوى والاستشارات
+          </div>
+          <div class="portrait-inner">
+            <img id="heroPortraitImg" src="images/lawyer-hero.jpg" alt="المحامي علي كاضم لفتة" />
+            <div class="portrait-overlay">
+              <h3 id="portraitName">المحامي علي كاضم لفتة</h3>
+              <p>الترافع أمام محاكم الجنايات والبداءة والأحوال الشخصية والتمييز</p>
+              <a id="portraitWaBtn" href="https://wa.me/9647711449905?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%A3%D8%B3%D8%AA%D8%A7%D8%B0%20%D8%B9%D9%84%D9%8A%20%D9%83%D8%A7%D8%B6%D9%85%20%D9%84%D9%81%D8%AA%D8%A9%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9%20%D9%88%D8%AA%D9%88%D9%83%D9%8A%D9%84%D9%83%D9%85%20%D9%81%D9%8A%20%D9%82%D8%B6%D9%8A%D8%A9" target="_blank" rel="noopener" class="portrait-direct-btn">
+                <i class="fa-brands fa-whatsapp"></i>
+                راسل المحامي مباشرة لمتابعة قضيتك
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Strip -->
+  <div class="container stats-bar">
+    <div class="stats-grid">
+      <div class="stat-box">
+        <div class="stat-num" id="statCases">+650</div>
+        <div class="stat-label">دعوى ومرافعة قانونية</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num" id="statExp">+10</div>
+        <div class="stat-label">سنوات خبرة وممارسة قانونية</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num" id="statConsult">+1800</div>
+        <div class="stat-label">استشارة وحل قانوني منجز</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num" id="statCommit">100%</div>
+        <div class="stat-label">سرية تامة والتزام مهني</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- About Section -->
+  <section class="sec sec-white" id="about">
+    <div class="container about-grid">
+      <div class="about-photo-card">
+        <img id="aboutPortraitImg" src="images/lawyer-about.jpg" alt="المحامي علي كاضم لفتة" />
+        <div class="about-badge-float">
+          <div>
+            <strong style="display:block;font-size:15px;">المحامي علي كاضم لفتة</strong>
+            <span style="font-size:12px;color:var(--gold-300);">خبرة، التزام، ودفاع قانوني حاسم</span>
+          </div>
+          <a href="#intake" class="btn-sm btn-gold" style="text-decoration:none;">احجز موعدك</a>
+        </div>
+      </div>
+
+      <div>
+        <span class="sec-kicker"><i class="fa-solid fa-user-tie"></i> نبذة عن المحامي</span>
+        <h2 style="font-size:clamp(24px,3vw,34px);margin-bottom:14px;color:var(--navy-900);">
+          شريكك القانوني الموثوق لحماية حقوقك أمام كافة درجات التقاضي
+        </h2>
+        <p id="aboutTextDisplay" style="color:var(--text-muted);font-size:15.5px;line-height:1.9;"></p>
+
+        <div class="about-points">
+          <div class="about-point">
+            <i class="fa-solid fa-user-shield"></i>
+            <div>
+              <strong>سرية وموثوقية مطلقة</strong>
+              <span>حفظ كامل لخصوصية الموكل ومستنداته دون إفشاء أي تفاصيل.</span>
+            </div>
+          </div>
+          <div class="about-point">
+            <i class="fa-solid fa-bolt"></i>
+            <div>
+              <strong>تحرك سريع في القضايا الطارئة</strong>
+              <span>متابعة عاجلة في حالات التوقيف والاستدعاء وأوامر القبض.</span>
+            </div>
+          </div>
+          <div class="about-point">
+            <i class="fa-solid fa-book-open-reader"></i>
+            <div>
+              <strong>صياغة لوائح تمييزية رصينة</strong>
+              <span>دفوع مدعومة بأحدث القرارات التمييزية والنصوص القانونية.</span>
+            </div>
+          </div>
+          <div class="about-point">
+            <i class="fa-solid fa-comments"></i>
+            <div>
+              <strong>تواصل مباشر مع المحامي</strong>
+              <span>تحديث مستمر بمراحل الدعوى ومواعيد المرافعات خطوة بخطوة.</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;gap:12px;">
+          <a href="#intake" class="btn btn-gold"><i class="fa-solid fa-paper-plane"></i> اعرض قضيتك الآن</a>
+          <a href="#laws" class="btn" style="background:var(--navy-900);color:#fff;"><i class="fa-solid fa-book"></i> تصفح القوانين والأحكام</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Legal Services / Practice Areas -->
+  <section class="sec" id="services">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker"><i class="fa-solid fa-briefcase"></i> مجالات العمل واستلام الدعاوى</span>
+        <h2>التخصصات القانونية التي يتولاها المكتب</h2>
+        <p>نقدم تغطية قانونية شاملة لجميع القضايا المدنية، الجنائية، العقارية، والأسرية بمهنية عالية وخطة دفاع مدروسة لكل ملف.</p>
+      </div>
+
+      <div class="cards-grid-4">
+        <div class="practice-card">
+          <div class="practice-icon"><i class="fa-solid fa-handcuffs"></i></div>
+          <h3>الدعاوى الجنائية والجزائية</h3>
+          <p>الحضور أمام محاكم التحقيق والجنح والجنايات، طلبات الكفالة وإخلاء السبيل، الدفاع في قضايا القتل والمشاجرات والاحتيال والتزوير.</p>
+          <a href="#intake" onclick="preselectCase('قضية جنائية / جزائية')" class="card-link">اطلب استلام الدعوى <i class="fa-solid fa-arrow-left"></i></a>
+        </div>
+
+        <div class="practice-card">
+          <div class="practice-icon"><i class="fa-solid fa-people-roof"></i></div>
+          <h3>قضايا الأحوال الشخصية</h3>
+          <p>دعاوى الزواج والطلاق والتفريق للضرر، النفقة الماضية والمستمرة، الحضانة والمشاهدة، المهر والأثاث الزوجية، والقسامات الشرعية والميراث.</p>
+          <a href="#intake" onclick="preselectCase('أحوال شخصية (طلاق/نفقة/حضانة/ميراث)')" class="card-link">اطلب استلام الدعوى <i class="fa-solid fa-arrow-left"></i></a>
+        </div>
+
+        <div class="practice-card">
+          <div class="practice-icon"><i class="fa-solid fa-building-columns"></i></div>
+          <h3>القضايا المدنية والعقارية</h3>
+          <p>دعاوى تمليك العقار، إزالة الشيوع، منع المعارضة وأجر المثل، التخلية، فسخ عقود البيع والمقاولات، والمطالبة بالتعويض المادي والمعنوي.</p>
+          <a href="#intake" onclick="preselectCase('قضية مدنية أو عقارية')" class="card-link">اطلب استلام الدعوى <i class="fa-solid fa-arrow-left"></i></a>
+        </div>
+
+        <div class="practice-card">
+          <div class="practice-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+          <h3>القضايا التجارية والشركات</h3>
+          <p>تحصيل الديون، الصكوك بدون رصيد والكمبيالات، تأسيس الشركات وتسجيل العلامات التجارية، وصياغة عقود الشراكة والتوريد.</p>
+          <a href="#intake" onclick="preselectCase('قضية تجارية / ديون وصكوك')" class="card-link">اطلب استلام الدعوى <i class="fa-solid fa-arrow-left"></i></a>
+        </div>
+
+        <div class="practice-card">
+          <div class="practice-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <h3>الجرائم الإلكترونية والابتزاز</h3>
+          <p>تحريك شكاوى الابتزاز الإلكتروني، التهديد، التشهير، انتحال الصفة وسرقة الحسابات بسرية تامة وبالتنسيق مع الجهات المختصة.</p>
+          <a href="#intake" onclick="preselectCase('جريمة إلكترونية / ابتزاز وتشهير')" class="card-link">اطلب استلام الدعوى <i class="fa-solid fa-arrow-left"></i></a>
+        </div>
+
+        <div class="practice-card">
+          <div class="practice-icon"><i class="fa-solid fa-landmark"></i></div>
+          <h3>القضاء الإداري والوظيفي</h3>
+          <p>الطعن بالقرارات الإدارية والعقوبات الانضباطية، قضايا الفصل التعسفي، العلاوات والترفيع، والحقوق التقاعدية للموظفين.</p>
+          <a href="#intake" onclick="preselectCase('قضاء إداري / وظيفي')" class="card-link">اطلب استلام الدعوى <i class="fa-solid fa-arrow-left"></i></a>
+        </div>
+
+        <div class="practice-card">
+          <div class="practice-icon"><i class="fa-solid fa-gavel"></i></div>
+          <h3>التمييز وإعادة المحاكمة</h3>
+          <p>إعداد اللوائح الاستئنافية والتمييزية وتصحيح القرار التمييزي وطلبات إعادة المحاكمة أمام محكمة التمييز الاتحادية ومحاكم الاستئناف.</p>
+          <a href="#intake" onclick="preselectCase('طعن استئنافي أو تمييزي')" class="card-link">اطلب استلام الدعوى <i class="fa-solid fa-arrow-left"></i></a>
+        </div>
+
+        <div class="practice-card">
+          <div class="practice-icon"><i class="fa-solid fa-file-contract"></i></div>
+          <h3>العقود والاستشارات القانونية</h3>
+          <p>صياغة ومراجعة عقود البيع والإيجار والمقاولات والاستثمار، وتوجيه الإنذارات العدلية، وتقديم استشارات وقائية قبل اتخاذ أي قرار مالي.</p>
+          <a href="#intake" onclick="preselectCase('استشارة قانونية أو صياغة عقد')" class="card-link">اطلب استشارة الآن <i class="fa-solid fa-arrow-left"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Appeals Deadline Guide (High Value for Visitors) -->
+  <section class="sec sec-dark">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker"><i class="fa-solid fa-clock-rotate-left"></i> أداة قانونية مجانية للزوار</span>
+        <h2>دليل المدد القانونية للطعن في الأحكام العراقية</h2>
+        <p>اختر نوع المحكمة أو القضية لمعرفة مدد الاستئناف والتمييز والجهة المختصة فوراً قبل فوات المدة القانونية.</p>
+      </div>
+
+      <div class="tool-box">
+        <div class="tool-tabs" id="deadlineTabs">
+          <button class="tool-tab active" data-key="civil">أحكام البداءة والمدني</button>
+          <button class="tool-tab" data-key="family">الأحوال الشخصية</button>
+          <button class="tool-tab" data-key="criminal">الجنح والجنايات</button>
+          <button class="tool-tab" data-key="admin">القضاء الإداري والوظيفي</button>
+        </div>
+
+        <div class="tool-result" id="deadlineResult"></div>
+        <div style="margin-top:18px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+          <small style="color:#B8C4DF;"><i class="fa-solid fa-circle-info" style="color:var(--gold-400);"></i> هذه المدد استرشادية وفق القوانين العراقية النافذة وتُحتسب من اليوم التالي للتبليغ.</small>
+          <a href="#intake" class="btn-sm btn-gold" style="padding:9px 16px;text-decoration:none;"><i class="fa-solid fa-bolt"></i> احجز مراجعة عاجلة لحكمك</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Iraqi Laws & Rulings Encyclopedia -->
+  <section class="sec sec-white" id="laws">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker"><i class="fa-solid fa-book-bookmark"></i> موسوعة القوانين والأحكام</span>
+        <h2>أهم النصوص والأحكام القانونية التي تهم كل مواطن</h2>
+        <p>مكتبة قانونية مبسطة ومنظمة تشرح المواد الأكثر تداولاً في المحاكم العراقية مع نصيحة عملية مباشرة من المحامي.</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-pills" id="lawFilters"></div>
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="lawSearch" placeholder="ابحث في القوانين (مثلاً: ابتزاز، عقار، حضانة، صك)..." />
+        </div>
+      </div>
+
+      <div class="cards-grid-2" id="lawsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Legal Articles & Topics -->
+  <section class="sec" id="articles">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker"><i class="fa-solid fa-newspaper"></i> الثقافة والمقالات القانونية</span>
+        <h2>مواضيع ومقالات قانونية شاملة</h2>
+        <p>شروحات تفصيلية ومقالات توعوية مكتوبة بعناية لحماية حقوقك وتوضيح الإجراءات القضائية خطوة بخطوة.</p>
+      </div>
+
+      <div class="cards-grid-3" id="articlesGrid"></div>
+    </div>
+  </section>
+
+  <!-- Legal News Section -->
+  <section class="sec sec-white" id="news">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker"><i class="fa-solid fa-bullhorn"></i> أخبار وتنبيهات قانونية</span>
+        <h2>أحدث الأخبار والتحديثات التشريعية</h2>
+        <p>تابع آخر التنبيهات القضائية والتعديلات القانونية المهمة التي ينشرها المكتب لخدمة المواطنين.</p>
+      </div>
+
+      <div class="cards-grid-2" id="newsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Video Library -->
+  <section class="sec" id="videos">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker"><i class="fa-solid fa-circle-play"></i> مكتبة الفيديوهات التوعوية</span>
+        <h2>فيديوهات وإرشادات قانونية مرئية</h2>
+        <p>شروحات مرئية مختصرة لأكثر المواقف القانونية شيوعاً (يمكن للمحامي إضافة وتحديث روابط الفيديوهات مباشرة من لوحة التحكم).</p>
+      </div>
+
+      <div class="cards-grid-4" id="videosGrid"></div>
+    </div>
+  </section>
+
+  <!-- Photo Gallery -->
+  <section class="sec sec-white" id="gallery">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker"><i class="fa-solid fa-images"></i> معرض الصور</span>
+        <h2>صور المحامي ونشاطات المكتب</h2>
+        <p>توثيق مرئي لحضور المحامي وأنشطته المهنية، مع إمكانية رفع صور جديدة بسهولة من لوحة التحكم.</p>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <!-- Case Intake & Direct Consultation Form -->
+  <section class="sec" id="intake">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker"><i class="fa-solid fa-scale-unbalanced"></i> استلام الدعاوى والاستشارات</span>
+        <h2>اعرض قضيتك مباشرة على المحامي علي كاضم لفتة</h2>
+        <p>املأ النموذج التالي وسيتحول طلبك فوراً برسالة مرتبة إلى واتساب المحامي لبدء دراسة الملف والرد عليك بأسرع وقت.</p>
+      </div>
+
+      <div class="intake-grid">
+        <div class="contact-info-card">
+          <div class="contact-mini-lawyer">
+            <img id="contactThumbImg" src="images/lawyer-hero.jpg" alt="المحامي علي كاضم لفتة" />
+            <div>
+              <h3 id="contactLawyerName" style="font-size:19px;margin-bottom:2px;">المحامي علي كاضم لفتة</h3>
+              <span style="font-size:13px;color:var(--gold-300);">استلام الدعاوى والترافع أمام كافة المحاكم</span>
+            </div>
+          </div>
+
+          <div class="info-row">
+            <i class="fa-solid fa-phone-volume"></i>
+            <div>
+              <strong style="display:block;font-size:14px;">رقم المحامي المباشر (اتصال + واتساب)</strong>
+              <a id="contactPhoneLink" href="tel:+9647711449905" class="phone-ltr" style="font-size:17px;">+9647711449905</a>
+            </div>
+          </div>
+
+          <div class="info-row">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong style="display:block;font-size:14px;">نطاق العمل والمحاكم</strong>
+              <span id="contactLocation" style="font-size:13.5px;color:#CFD8EC;"></span>
+            </div>
+          </div>
+
+          <div class="info-row">
+            <i class="fa-solid fa-clock"></i>
+            <div>
+              <strong style="display:block;font-size:14px;">أوقات العمل واستقبال الدعاوى</strong>
+              <span id="contactHours" style="font-size:13.5px;color:#CFD8EC;"></span>
+            </div>
+          </div>
+
+          <div style="margin-top:22px;display:flex;flex-direction:column;gap:10px;">
+            <a id="contactWaDirect" href="https://wa.me/9647711449905" target="_blank" rel="noopener" class="btn btn-whatsapp" style="width:100%;">
+              <i class="fa-brands fa-whatsapp"></i> تواصل فوري عبر واتساب
+            </a>
+            <a id="contactCallDirect" href="tel:+9647711449905" class="btn btn-outline-light" style="width:100%;">
+              <i class="fa-solid fa-phone"></i> اتصال هاتفي مباشر
+            </a>
+          </div>
+        </div>
+
+        <form class="intake-form-card" id="caseForm">
+          <h3 style="font-size:21px;color:var(--navy-900);margin-bottom:6px;">استمارة استلام دعوى / طلب استشارة</h3>
+          <p style="font-size:13.5px;color:var(--text-muted);margin-bottom:20px;">جميع البيانات تعامل بسرية قانونية تامة.</p>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label>الاسم الكامل *</label>
+              <input type="text" id="cName" required placeholder="اكتب اسمك الثلاثي أو الكامل" />
+            </div>
+            <div class="form-group">
+              <label>رقم الهاتف *</label>
+              <input type="tel" id="cPhone" required placeholder="077xxxxxxxx" />
+            </div>
+            <div class="form-group">
+              <label>نوع القضية / التخصص *</label>
+              <select id="cType" required>
+                <option value="قضية جنائية / جزائية">قضية جنائية / جزائية</option>
+                <option value="أحوال شخصية (طلاق/نفقة/حضانة/ميراث)">أحوال شخصية (طلاق / نفقة / حضانة / ميراث)</option>
+                <option value="قضية مدنية أو عقارية">قضية مدنية أو عقارية</option>
+                <option value="قضية تجارية / ديون وصكوك">قضية تجارية / ديون وصكوك</option>
+                <option value="جريمة إلكترونية / ابتزاز وتشهير">جريمة إلكترونية / ابتزاز وتشهير</option>
+                <option value="قضاء إداري / وظيفي">قضاء إداري / وظيفي</option>
+                <option value="طعن استئنافي أو تمييزي">طعن استئنافي أو تمييزي</option>
+                <option value="استشارة قانونية أو صياغة عقد">استشارة قانونية أو صياغة عقد</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>المحافظة / المحكمة</label>
+              <input type="text" id="cCity" placeholder="مثلاً: بغداد - الكرخ / الرصافة / البصرة..." />
+            </div>
+            <div class="form-group full">
+              <label>درجة الاستعجال</label>
+              <select id="cUrgency">
+                <option value="عادي (دراسة ملف واستشارة)">عادي (دراسة ملف واستشارة)</option>
+                <option value="مهم (لدي موعد جلسة أو مدة طعن قريبة)">مهم (لدي موعد جلسة أو مدة طعن قريبة)</option>
+                <option value="طارئ جداً (توقيف / أمر قبض / ابتزاز فوري)">طارئ جداً (توقيف / أمر قبض / ابتزاز فوري)</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label>ملخص القضية أو الاستشارة *</label>
+              <textarea id="cDetails" rows="4" required placeholder="اشرح باختصار وقائع القضية، وهل توجد دعوى قائمة أو قرار صادر سابقاً..."></textarea>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-gold" style="width:100%;margin-top:18px;font-size:16px;">
+            <i class="fa-brands fa-whatsapp"></i>
+            إرسال تفاصيل القضية مباشرة إلى المحامي
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="sec sec-white" id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker"><i class="fa-solid fa-circle-question"></i> أسئلة شائعة</span>
+        <h2>إجابات سريعة قبل توكيل المحامي</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-q" type="button">كيف أبدأ بتوكيل المحامي علي كاضم لفتة لاستلام قضيتي؟ <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="faq-a">يمكنك التواصل مباشرة عبر الواتساب أو الاتصال على الرقم <span class="phone-ltr">+9647711449905</span> أو تعبئة استمارة استلام الدعوى أعلاه. يتم تقييم الوقائع والمستندات أولاً، ثم الاتفاق على خطة العمل والأتعاب وتنظيم الوكالة الأصولية لدى كاتب العدل أو المحكمة.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">هل يستلم المحامي الدعاوى خارج بغداد؟ <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="faq-a">نعم، يمتد نطاق الترافع ليشمل محاكم بغداد (الكرخ والرصافة) ومختلف محاكم المحافظات العراقية، بالإضافة إلى تقديم الاستشارات وإعداد اللوائح التمييزية للعملاء داخل العراق وخارجه.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">ما هي المستمسكات المطلوبة لعمل وكالة للمحامي؟ <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="faq-a">البطاقة الوطنية الموحدة (أو هوية الأحوال المدنية وشهادة الجنسية) مع بطاقة السكن، ويُفضل تنظيم وكالة خاصة مخصصة للدعوى المطلوبة لضمان وضوح الصلاحيات وحماية الموكل.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">هل المعلومات والمستندات التي أرسلها تبقى سرية؟ <i class="fa-solid fa-chevron-down"></i></button>
+          <div class="faq-a">بالتأكيد؛ السرية المهنية واجب قانوني وأخلاقي ملزم للمحامي، ولا يتم مشاركة أي معلومة أو مستند مع أي طرف خارج نطاق الدعوى وبموافقة الموكل.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="margin-bottom:14px;">
+            <div class="brand-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+            <div class="brand-text">
+              <strong id="footerLawyerName">المحامي علي كاضم لفتة</strong>
+              <span>مكتب المحاماة والاستشارات القانونية</span>
+            </div>
+          </div>
+          <p style="font-size:13.8px;color:#A9B6D3;max-width:380px;">
+            منصة قانونية متكاملة لاستلام الدعاوى، الترافع أمام كافة المحاكم العراقية، ونشر الوعي القانوني السليم لحفظ حقوق المواطنين.
+          </p>
+        </div>
+
+        <div>
+          <h4 style="color:var(--gold-300);margin-bottom:12px;">روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="#about">عن المحامي</a></li>
+            <li><a href="#services">التخصصات واستلام الدعاوى</a></li>
+            <li><a href="#laws">موسوعة القوانين العراقية</a></li>
+            <li><a href="#articles">المقالات والمواضيع</a></li>
+            <li><a href="#news">الأخبار والتحديثات</a></li>
+            <li><a href="#intake">استمارة إرسال قضية</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 style="color:var(--gold-300);margin-bottom:12px;">تواصل مع المكتب</h4>
+          <ul class="footer-links">
+            <li><i class="fa-solid fa-phone" style="color:var(--gold-400);margin-left:6px;"></i> <a id="footerPhone" href="tel:+9647711449905" class="phone-ltr">+9647711449905</a></li>
+            <li><i class="fa-brands fa-whatsapp" style="color:#22C55E;margin-left:6px;"></i> <a id="footerWa" href="https://wa.me/9647711449905" target="_blank" rel="noopener">واتساب المحامي المباشر</a></li>
+            <li><i class="fa-solid fa-location-dot" style="color:var(--gold-400);margin-left:6px;"></i> بغداد — العراق</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-main-copy">
+          <span>© <span id="yearNow"></span> جميع الحقوق محفوظة — <strong id="copyLawyerName" style="color:#fff;">المحامي علي كاضم لفتة</strong></span>
+          <button type="button" class="admin-trigger-btn" id="openAdminBtn">
+            <i class="fa-solid fa-lock"></i> لوحة التحكم
+          </button>
+        </div>
+
+        <!-- Very small programmer rights + tiny WhatsApp button without displaying number -->
+        <div class="dev-credit-row">
+          <span>المبرمج علي 777</span>
+          <a href="https://wa.me/9647700275577" target="_blank" rel="noopener" class="dev-wa-tiny" aria-label="تواصل معنا عبر واتساب">
+            <i class="fa-brands fa-whatsapp"></i> تواصل معنا
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Quick Actions for Lawyer -->
+  <div class="floating-actions">
+    <a id="fabWa" href="https://wa.me/9647711449905" target="_blank" rel="noopener" class="fab fab-wa" title="مراسلة المحامي واتساب">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <a id="fabCall" href="tel:+9647711449905" class="fab fab-call" title="اتصال مباشر بالمحامي">
+      <i class="fa-solid fa-phone"></i>
+    </a>
+  </div>
+
+  <!-- Reader / Media Modal -->
+  <div class="modal-backdrop" id="readerModal">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="readerTitle" style="font-size:18px;">تفاصيل</h3>
+        <button class="modal-close" onclick="closeModal('readerModal')"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body" id="readerBody"></div>
+    </div>
+  </div>
+
+  <!-- Admin Login Modal -->
+  <div class="modal-backdrop" id="loginModal">
+    <div class="modal-box" style="max-width:430px;">
+      <div class="modal-head">
+        <h3 style="font-size:17px;"><i class="fa-solid fa-shield-halved" style="color:var(--gold-400);margin-left:7px;"></i> تسجيل دخول لوحة التحكم</h3>
+        <button class="modal-close" onclick="closeModal('loginModal')"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body">
+        <form id="adminLoginForm">
+          <div class="form-group" style="margin-bottom:14px;">
+            <label>اسم المستخدم</label>
+            <input type="text" id="loginUser" required autocomplete="username" placeholder="أدخل اسم المستخدم" />
+          </div>
+          <div class="form-group" style="margin-bottom:16px;">
+            <label>كلمة المرور</label>
+            <input type="password" id="loginPass" required autocomplete="current-password" placeholder="أدخل كلمة المرور" />
+          </div>
+          <div id="loginErr" style="color:var(--danger);font-size:13px;font-weight:700;margin-bottom:10px;display:none;"></div>
+          <button type="submit" class="btn btn-gold" style="width:100%;">دخول إلى لوحة الإدارة</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Dashboard Modal -->
+  <div class="modal-backdrop" id="adminModal">
+    <div class="modal-box wide">
+      <div class="modal-head">
+        <h3 style="font-size:18px;"><i class="fa-solid fa-sliders" style="color:var(--gold-400);margin-left:8px;"></i> لوحة تحكم موقع المحامي علي كاضم لفتة</h3>
+        <div style="display:flex;gap:8px;align-items:center;">
+          <button class="btn-sm btn-gold" onclick="downloadDataJson()"><i class="fa-solid fa-download"></i> حفظ وتحميل data.json</button>
+          <button class="modal-close" onclick="closeModal('adminModal')"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="admin-tabs" id="adminTabs">
+          <button class="admin-tab active" data-tab="articles"><i class="fa-solid fa-newspaper"></i> المواضيع والمقالات</button>
+          <button class="admin-tab" data-tab="news"><i class="fa-solid fa-bullhorn"></i> الأخبار</button>
+          <button class="admin-tab" data-tab="laws"><i class="fa-solid fa-scale-balanced"></i> القوانين والأحكام</button>
+          <button class="admin-tab" data-tab="gallery"><i class="fa-solid fa-images"></i> الصور</button>
+          <button class="admin-tab" data-tab="videos"><i class="fa-solid fa-video"></i> الفيديوهات</button>
+          <button class="admin-tab" data-tab="settings"><i class="fa-solid fa-gear"></i> الإعدادات والرقم</button>
+          <button class="admin-tab" data-tab="publish"><i class="fa-brands fa-github"></i> النشر على GitHub والأمان</button>
+        </div>
+        <div id="adminTabContent"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    // Embedded default data so site works both on GitHub Pages and locally
+    const DEFAULT_DATA = {"settings": {"lawyerName": "المحامي علي كاضم لفتة", "titleBadge": "محامٍ ومستشار قانوني معتمد — استلام كافة الدعاوى", "heroSubtitle": "تمثيل قانوني رصين أمام كافة المحاكم العراقية، دفاع جنائي ومدني متكامل، صياغة اللوائح التمييزية والعقود، واستشارات قانونية فورية تحفظ حقوقك بسرية ومهنية تامة.", "phone": "+9647711449905", "whatsapp": "9647711449905", "location": "بغداد — جمهورية العراق (التمثيل أمام كافة محاكم المحافظات)", "workingHours": "السبت – الخميس: 9:00 صباحاً – 9:00 مساءً | الحالات الطارئة والتوقيف: 24/7", "aboutText": "المحامي علي كاضم لفتة، مختص بالترافع أمام محاكم البداءة، الأحوال الشخصية، التحقيق، الجنح، الجنايات، الاستئناف، ومحكمة التمييز الاتحادية. نعتمد في مكتبنا على دراسة دقيقة لوقائع الدعوى وتدقيق الأدلة والمستندات وبناء دفوع قانونية رصينة مستندة إلى أحدث القرارات التمييزية العراقية، لضمان أعلى درجات الحماية القانونية لموكلينا مع متابعة مستمرة لكل مرحلة من مراحل الدعوى.", "heroImage": "images/lawyer-hero.jpg", "aboutImage": "images/lawyer-about.jpg", "stats": {"cases": "+650", "experience": "+10", "consultations": "+1800", "commitment": "100%"}}, "news": [{"id": "n1", "title": "توضيح مهم حول إجراءات الطعن التمييزي والمدد الحتمية في القضايا المدنية والجزائية", "date": "2026-12-24", "tag": "إرشاد قضائي", "summary": "الالتزام بالمدد القانونية للطعن التمييزي والاستئنافي هو الضمان الأول لعدم رد الطعن شكلاً؛ نوصي بمراجعة المحامي فور تبلغك بالحكم أو صدوره وجاهياً."}, {"id": "n2", "title": "تشديد الإجراءات القانونية بحق جرائم الابتزاز الإلكتروني والتهديد عبر منصات التواصل", "date": "2026-12-20", "tag": "الأمن القانوني", "summary": "القضاء العراقي يتعامل بحزم مع قضايا التهديد الإلكتروني وفق المادة 430 وما يليها من قانون العقوبات، مع سرية تامة لبيانات المشتكي وحماية خصوصيته."}, {"id": "n3", "title": "تنبيه للمواطنين قبل توقيع عقود بيع وشراء العقارات خارج دائرة التسجيل العقاري", "date": "2026-12-15", "tag": "قضايا عقارية", "summary": "تنظيم عقد بيع ابتدائي غير مدقق قانونياً يعرض المشتري لخسائر فادحة؛ التحقق من الإشارات والحجوزات وسند التمليك خطوة إلزامية قبل دفع أي مبلغ."}, {"id": "n4", "title": "إرشادات حول دعاوى النفقة والحضانة والمشاهدة وتنفيذ الأحكام عبر دوائر التنفيذ", "date": "2026-12-10", "tag": "أحوال شخصية", "summary": "يمكن المطالبة بالنفقة المؤقتة أثناء سير الدعوى لضمان استقرار الأسرة، وتنفذ أحكام الأحوال الشخصية بصورة عاجلة عبر دوائر التنفيذ المختصة."}, {"id": "n5", "title": "فتح باب استلام الدعاوى والاستشارات المباشرة والطارئة على مدار الساعة", "date": "2026-12-05", "tag": "إعلان المكتب", "summary": "يستقبل مكتب المحامي علي كاضم لفتة كافة الدعاوى الجنائية والمدنية والعقارية والأحوال الشخصية مع خدمة الاستشارة السريعة عبر الواتساب والاتصال المباشر."}], "laws": [{"id": "l1", "category": "جنائي", "lawName": "قانون العقوبات العراقي رقم 111 لسنة 1969", "article": "المادة 430 — جريمة التهديد والابتزاز", "summary": "يعاقب بالسجن مدة لا تزيد على سبع سنوات أو بالحبس كل من هدد آخر بارتكاب جناية ضد نفسه أو ماله أو شرفه أو بإسناد أمور خادشة للشرف وكان التهديد مصحوباً بطلب أو تكليف بأمر.", "advice": "عند التعرض لأي تهديد أو ابتزاز إلكتروني، احتفظ بكافة المحادثات والروابط والصور الأصلية دون حذف، ولا تقم بتحويل أي مبالغ، وتواصل فوراً مع المحامي لتحريك الشكوى بسرية تامة."}, {"id": "l2", "category": "جنائي", "lawName": "قانون أصول المحاكمات الجزائية رقم 23 لسنة 1971", "article": "المادة 123 — ضمانات المتهم أمام قاضي التحقيق", "summary": "يجب على قاضي التحقيق استجواب المتهم خلال 24 ساعة من حضوره، وللمتهم الحق الكامل في توكيل محامٍ للدفاع عنه، ولا يجوز إكراهه بأي وسيلة غير مشروعة لانتزاع اعتراف.", "advice": "أهم مرحلة في أي قضية جزائية هي مرحلة التحقيق الابتدائي؛ حضور المحامي مع المتهم منذ الساعات الأولى يصنع الفارق الحقيقي في مسار الدعوى وإخلاء السبيل بالكفالة."}, {"id": "l3", "category": "جنائي", "lawName": "قانون العقوبات العراقي رقم 111 لسنة 1969", "article": "المادة 459 — إصدار صك بدون رصيد", "summary": "يعاقب بالحبس وبغرامة كل من أعطى بسوء نية صكاً وهو يعلم بأن ليس له مقابل وفاء كافٍ قائم وقابل للتصرف فيه، أو استرد الرصيد بعد إعطائه أو أمر المصرف بعدم الصرف.", "advice": "يجب مراجعة المصرف للحصول على ورقة الاستشهاد بالرفض ضمن المدة القانونية لتثبيت الجريمة، ويمكن تحصيل المبلغ جزائياً ومدنياً بصورة متوازية."}, {"id": "l4", "category": "أحوال شخصية", "lawName": "قانون الأحوال الشخصية العراقي رقم 188 لسنة 1959", "article": "المادة 57 — أحكام الحضانة والمشاهدة", "summary": "الأم أحق بحضانة الولد وتربيته حال قيام الزوجية وبعد الفرقة ما لم يتضرر المحضون من ذلك، ويشترط في الحاضنة أن تكون بالغة عاقلة أمينة قادرة على تربية المحضون وصيانته.", "advice": "تُراعى دائماً مصلحة المحضون الفضلى في دعاوى الحضانة والمشاهدة؛ كما يمكن تنظيم أوقات المشاهدة والاستصحاب بقرار قضائي ملزم."}, {"id": "l5", "category": "أحوال شخصية", "lawName": "قانون الأحوال الشخصية العراقي رقم 188 لسنة 1959", "article": "المادة 40 — التفريق للضرر والخلاف", "summary": "لكل من الزوجين طلب التفريق إذا أضر الزوج الآخر به أو بأولاده ضرراً يتعذر معه استمرار الحياة الزوجية، وكذلك عند ارتكاب الخيانة الزوجية أو الإضرار المادي أو المعنوي الثابت.", "advice": "نجاح دعوى التفريق يعتمد على اختيار السبب القانوني الصحيح وتقديم البينة المعتبرة (شهود، تقارير طبية، قرارات قضائية) مع حفظ كامل الحقوق المالية."}, {"id": "l6", "category": "مدني وعقاري", "lawName": "القانون المدني العراقي رقم 40 لسنة 1951", "article": "المادة 508 — انعقاد بيع العقار والتسجيل", "summary": "بيع العقار لا ينعقد إلا إذا سُجل في الدائرة المختصة (التسجيل العقاري) واستوفى الشكل الذي نص عليه القانون، أما البيع الخارجي فيرتب التزامات تعويضية وفق القرارات النافذة.", "advice": "قبل الشراء، تأكد من مطابقة السند العقاري، خلوه من الحجز أو الرهن أو إشارة عدم التصرف، وتحقق من صحة الوكالة إذا كان البائع وكيلاً."}, {"id": "l7", "category": "مدني وعقاري", "lawName": "القانون المدني العراقي رقم 40 لسنة 1951", "article": "المادة 1070 وما يليها — دعوى إزالة الشيوع", "summary": "لكل شريك في عقار مملوك على الشيوع حق المطالبة بقسمته رضاءً أو قضاءً، وإذا تعذرت القسمة العينية دون ضرر يُباع العقار بالمزايدة العلنية وتُوزع القيمة على الشركاء حسب سهامهم.", "advice": "في نزاعات الورثة أو الشركاء على العقارات، تُعد دعوى إزالة الشيوع الحل القانوني الحاسم لتحصيل نصيبك المالي دون بقاء العقار معلقاً لسنوات."}, {"id": "l8", "category": "تجاري", "lawName": "قانون التجارة العراقي رقم 30 لسنة 1984", "article": "الأوراق التجارية والكمبيالة (السفتجة والسند لأمر)", "summary": "الكمبيالة المستوفية لشروطها الشكلية (التاريخ، المبلغ، اسم المستفيد، تاريخ الاستحقاق، التوقيع) تُعد سنداً تنفيذياً قوياً يمكّن الدائن من تحصيل دينه عبر دوائر التنفيذ أو محكمة البداءة.", "advice": "احرص دائماً على توثيق الديون التجارية بكمبيالة أصولية أو عقد موثق يتضمن شرط التحكيم أو المحكمة المختصة وتفاصيل التسديد لضمان سرعة التنفيذ."}, {"id": "l9", "category": "مرافعات", "lawName": "قانون المرافعات المدنية رقم 83 لسنة 1969", "article": "المواد 187 و 204 — مدد الاستئناف والتمييز", "summary": "مدة الطعن بطريق الاستئناف 15 يوماً من اليوم التالي لتبليغ الحكم أو اعتباره مبلغاً، ومدة التمييز في الأحكام الصادرة من محاكم البداءة والاستئناف 30 يوماً (و10 أيام للأحوال الشخصية والقرارات المستعجلة).", "advice": "فوات يوم واحد بعد انتهاء المدة القانونية يؤدي إلى رد الطعن شكلاً؛ لا تنتظر آخر يوم وتواصل مع المحامي لإعداد اللائحة التمييزية مبكراً."}, {"id": "l10", "category": "إداري", "lawName": "قانون مجلس الدولة رقم 65 لسنة 1979 المعدل", "article": "الطعن بالقرارات الإدارية والعقوبات الوظيفية", "summary": "يختص قضاء الموظفين والقضاء الإداري بالنظر في طعون الموظفين ضد العقوبات الانضباطية والفصل التعسفي وحرمان الترفيع، بشرط تقديم تظلم إداري خلال 30 يوماً من التبلغ بالأمر الإداري.", "advice": "كثير من الموظفين يخسرون حقوقهم بسبب عدم تقديم (التظلم الإداري) ضمن مدة الـ 30 يوماً قبل إقامة الدعوى أمام محكمة قضاء الموظفين."}], "articles": [{"id": "a1", "title": "الدليل الكامل لشراء عقار بأمان في العراق وتجنب الاحتيال العقاري", "category": "مدني وعقاري", "date": "2026-12-22", "readTime": "4 دقائق", "image": "images/lawyer-hero.jpg", "summary": "خطوات عملية ومجربة لفحص السند العقاري، التأكد من عدم وجود حجوزات أو ورثة معترضين، وصياغة عقد بيع يحمي أموالك بنسبة 100%.", "content": "تُعد صفقات بيع وشراء العقارات من أكبر القرارات المالية في حياة الفرد، وأي خطأ إجرائي بسيط قد يدخلك في نزاعات قضائية تمتد لسنوات.\n\nأولاً: فحص صورة القيد الحديثة (السند 23 / 25):\nلا تعتمد أبداً على نسخة قديمة من السند العقاري. اطلب صورة قيد حديثة صادرة قبل أيام قليلة من دائرة التسجيل العقاري المختصة للتأكد من خلو العقار من أي إشارة حجز احتياطي، رهن مصرفي، نزاع قضائي، أو منع تصرف.\n\nثانياً: التحقق من صفة البائع والوكالات:\nإذا كان البائع يتصرف بموجب وكالة، يجب التأكد من صحة صدور الوكالة لدى كاتب العدل وأنها غير ملغاة، وأنها تخوله صراحة حق البيع واستلام البدل.\n\nثالثاً: مطابقة المساحة والواقع الميداني:\nاحرص على مطابقة رقم المقاطعة والقطعة والحدود والمساحة الفعلية للعقار مع ما هو مثبت في السند، والتأكد من براءة ذمة الضرائب والماء والكهرباء.\n\nرابعاً: صياغة عقد ابتدائي محكم لدى محامٍ مختص:\nتضمين العقد شرطاً جزائياً واضحاً، وتحديد موعد قطعي لإتمام التقرير في التسجيل العقاري، وتوثيق استلام العربون بدقة يحفظ حقك القانوني الكامل في حال نكول أحد الطرفين."}, {"id": "a2", "title": "ماذا تفعل فور استدعائك لمركز الشرطة أو صدور أمر قبض؟ حقوقك التي يكفلها القانون", "category": "جنائي", "date": "2026-12-18", "readTime": "5 دقائق", "image": "images/lawyer-about.jpg", "summary": "تعرف على الضمانات الدستورية والقانونية للمتهم، متى يحق لك طلب محامٍ، وكيفية التعامل الصحيح مع إفادة التحقيق الابتدائي.", "content": "كثير من المواطنين يقعون في أخطاء قاتلة خلال الساعات الأولى للتحقيق بسبب التوتر أو الجهل بالحقوق القانونية، مما يصعّب مهمة الدفاع لاحقاً.\n\n1. حق الاستعانة بمحامٍ فوراً:\nيكفل القانون العراقي حقك في توكيل محامٍ منذ لحظة الاستدعاء الأولى وقبل تدوين أقوالك أمام ضابط التحقيق أو قاضي التحقيق.\n\n2. قراءة الإفادة بدقة قبل التوقيع:\nلا توقّع على أي ورقة تحقيقية دون قراءتها حرفياً والتأكد من أنها تعكس أقوالك الحقيقية بدقة، ولك الحق في طلب تصحيح أي عبارة غير دقيقة.\n\n3. التمييز بين الاستقدام وأمر القبض:\nفي كثير من الشكاوى (الجنح والمخالفات) يصدر القاضي أمر استقدام وليس قبضاً، ويمكن عبر المحامي الحضور المنظم وتقديم طلب التكفيل في نفس الجلسة.\n\n4. أهمية الدفوع القانونية المبكرة:\nتقديم المستندات المؤيدة، طلب سماع شهود النفي، والطعن تمييزاً بقرارات التوقيف أو الإحالة غير السليمة يختصر أشهراً من المعاناة."}, {"id": "a3", "title": "دعاوى النفقة والحضانة والمهر في محاكم الأحوال الشخصية العراقية", "category": "أحوال شخصية", "date": "2026-12-14", "readTime": "4 دقائق", "image": "images/lawyer-hero.jpg", "summary": "شرح مبسط لحقوق الزوجة والأطفال في النفقة الماضية والمستمرة، شروط استحقاق الحضانة، وكيفية تحصيل المهر المؤجل.", "content": "تحتل قضايا الأحوال الشخصية مكانة حساسة لأنها ترتبط مباشرة باستقرار الأسرة ومستقبل الأطفال.\n\nأولاً: أنواع النفقات:\nتشمل نفقة الزوجة (المستمرة والماضية بحدود القانون)، ونفقة الأولاد، والنفقة المؤقتة التي يفرضها القاضي بسرعة أثناء نظر الدعوى لحين حسمها.\n\nثانياً: الحضانة والمشاهدة:\nالأصل أن تكون الحضانة للأم ما دامت شروط الأمانة والقدرة متوافرة، ويجوز للأب إقامة دعوى المشاهدة لتنظيم رؤية أولاده في أوقات ومكان مناسبين.\n\nثالثاً: المهر المؤجل والأثاث الزوجية:\nيستحق المهر المؤجل عند الطلاق أو الوفاة، كما يحق للزوجة المطالبة بالأثاث الزوجية عيناً أو بقيمتها بعد إثبات عائديتها.\n\nنحرص في مكتب المحامي علي كاضم لفتة على معالجة القضايا الأسرية بأعلى درجات الخصوصية والاحترام، سواء عبر الحلول الودية الرضائية أو عبر الترافع القضائي الدقيق."}, {"id": "a4", "title": "الابتزاز الإلكتروني والتشهير: خطوات تحريك الشكوى وحماية سمعتك بسرية تامة", "category": "جرائم إلكترونية", "date": "2026-12-09", "readTime": "3 دقائق", "image": "images/lawyer-about.jpg", "summary": "كيف تجمع الأدلة الرقمية بشكل يقبله القضاء؟ وما هي العقوبات الصارمة التي يفرضها القانون العراقي بحق المبتزين؟", "content": "أصبحت جرائم الابتزاز الإلكتروني والتهديد بنشر الصور أو المحادثات من أكثر القضايا حساسية، والخطأ الأكبر الذي يقع فيه الضحية هو الرضوخ للمبتز أو دفع المال له.\n\nالخطوات القانونية الصحيحة:\n1. لا تحذف الحساب أو المحادثات: قم بتصوير الشاشة (Screenshot) وتصوير فيديو للشاشة يُظهر الرابط الأصلي لحساب المبتز ورقم هاتفه إن وجد.\n2. لا تستجيب للابتزاز المالي أو العاطفي: الدفع يشجع المبتز على الاستمرار والمطالبة بالمزيد.\n3. التوجه القانوني السري: يتولى المحامي تنظيم عريضة شكوى محكمة وتقديمها لقاضي التحقيق المختص ومفاتحة الجهات الفنية لتتبع الجاني وإلقاء القبض عليه بسرية كاملة تحافظ على سمعة المشتكي وعائلته.\n\nعقوبة الابتزاز قد تصل إلى السجن 7 سنوات، ويمكن معها المطالبة بتعويض مادي ومعنوي مجزٍ."}, {"id": "a5", "title": "تحصيل الديون التجارية: الفرق بين الصك بدون رصيد والكمبيالة وسند الدين العادي", "category": "تجاري", "date": "2026-12-03", "readTime": "4 دقائق", "image": "images/lawyer-hero.jpg", "summary": "متى تسلك الطريق الجزائي ومتى تلجأ لدائرة التنفيذ مباشرة؟ دليل التاجر والمواطن لاسترداد أمواله بأسرع طريق قانوني.", "content": "استرداد الديون يعتمد بنسبة 80% على نوع الورقة التي بيد الدائن وكيفية استخدامها قانونياً:\n\n• الصك بدون رصيد: يمنحك قوة مزدوجة؛ إذ يمكنك تحريك شكوى جزائية وفق المادة 459 عقوبات (مع إمكانية حبس المدين أو منعه من السفر) بالتوازي مع المطالبة بالمبلغ.\n• الكمبيالة (السند لأمر): يمكن تنفيذها مباشرة في دائرة التنفيذ دون الحاجة لدعوى بداءة طويلة، وإذا أنكر المدين التوقيع يُحال للمحكمة للمضاهاة.\n• سند الدين العادي أو التحويل البنكي: يُقام به دعوى مطالبة بمبلغ أمام محكمة البداءة مع إمكانية طلب وضع الحجز الاحتياطي على أموال المدين لضمان عدم تهريبها.\n\nاستشارة المحامي قبل توجيه الإنذار العدلي تضمن عدم ضياع حقك بالتقادم أو الأخطاء الشكلية."}, {"id": "a6", "title": "متى يحق لك نقض الحكم؟ أسرار كتابة اللائحة التمييزية أمام محكمة التمييز الاتحادية", "category": "مرافعات", "date": "2026-11-28", "readTime": "5 دقائق", "image": "images/lawyer-about.jpg", "summary": "الحكم الابتدائي ليس نهاية الطريق؛ تعرف على الأسباب القانونية القوية التي تقنع محكمة التمييز بنقض القرار وإعادة الحق لأصحابه.", "content": "خسارة دعوى في محكمة البداءة أو الجنح أو الأحوال الشخصية لا تعني نهاية القضية، فالقانون شرّع طرق الطعن لتصحيح الأخطاء القضائية.\n\nأبرز أسباب نقض الأحكام تمييزاً:\n1. مخالفة القانون أو الخطأ في تطبيقه أو تأويله.\n2. القصور في التحقيقات القضائية أو عدم الاستماع لدفوع جوهرية مؤثرة في نتيجة الدعوى.\n3. الاعتماد على تقرير خبرة مشوب بالخطأ الفني دون انتخاب خبراء أكثر عدداً.\n4. وقوع خطأ جوهري في إجراءات التبليغ أو تشكيل المحكمة.\n\nصياغة اللائحة التمييزية ليست سرداً عادياً للوقائع، بل هي تفنيد قانوني دقيق لفقرات الحكم المطعون فيه مقروناً بالنصوص القانونية والسوابق القضائية."}], "videos": [{"id": "v1", "title": "كيف تحمي حقك عند توقيع عقد بيع عقار أو إيجار؟", "duration": "03:45", "category": "توعية عقارية", "url": "", "thumbnail": "images/lawyer-hero.jpg", "description": "أهم 5 بنود قانونية يجب أن تتأكد من وجودها في أي عقد عقاري قبل التوقيع وتسليم المبلغ."}, {"id": "v2", "title": "حقوق المواطن القانونية عند الاستدعاء والتحقيق الابتدائي", "duration": "04:20", "category": "قضايا جنائية", "url": "", "thumbnail": "images/lawyer-about.jpg", "description": "شرح مبسط لإجراءات التحقيق، الكفالة، وكيفية التعامل القانوني الصحيح لحماية موقفك."}, {"id": "v3", "title": "إجراءات استلام الدعوى والتوكيل الرسمي للمحامي خطوة بخطوة", "duration": "02:55", "category": "إرشاد قانوني", "url": "", "thumbnail": "images/lawyer-hero.jpg", "description": "الفرق بين الوكالة العامة والوكالة الخاصة، والمستمسكات المطلوبة لفتح ملف الدعوى ومتابعتها."}, {"id": "v4", "title": "أحكام النفقة والحضانة والمشاهدة وفق القانون العراقي", "duration": "05:10", "category": "أحوال شخصية", "url": "", "thumbnail": "images/lawyer-about.jpg", "description": "توضيح أبرز التساؤلات اليومية حول حقوق الأسرة وتنفيذ قرارات محكمة الأحوال الشخصية."}], "gallery": [{"id": "g1", "title": "المحامي علي كاضم لفتة — المظهر الرسمي للمرافعات", "category": "المحامي", "image": "images/lawyer-hero.jpg", "caption": "تمثيل قانوني رصين واستلام كافة الدعاوى أمام المحاكم العراقية."}, {"id": "g2", "title": "المحامي علي كاضم لفتة — استشارات ومتابعة ميدانية", "category": "المحامي", "image": "images/lawyer-about.jpg", "caption": "تواصل مباشر وسريع مع الموكلين لدراسة الملفات وبناء خطة الدفاع."}]};
+
+    const STORAGE_KEY = 'lawyer_ali_kadhim_site_data_v1';
+    const AUTH_KEY = 'lawyer_ali_kadhim_admin_auth_v1';
+    const GH_KEY = 'lawyer_ali_kadhim_gh_cfg_v1';
+
+    let siteData = JSON.parse(JSON.stringify(DEFAULT_DATA));
+    let currentLawFilter = 'الكل';
+    let currentAdminTab = 'articles';
+    let isAdminLoggedIn = false;
+
+    const DEADLINES_DATA = {
+      civil: [
+        { label: 'مدة الاستئناف (أحكام البداءة)', value: '15 يوماً من اليوم التالي للتبليغ' },
+        { label: 'مدة الطعن التمييزي', value: '30 يوماً (و7 أيام للقرارات المتفرقة)' },
+        { label: 'المحكمة المختصة', value: 'محكمة الاستئناف بصفتها الأصلية أو التمييزية / محكمة التمييز الاتحادية' }
+      ],
+      family: [
+        { label: 'مدة التمييز في الأحوال الشخصية', value: '10 أيام من اليوم التالي لتبليغ الحكم' },
+        { label: 'النفقة المؤقتة والمستعجل', value: 'قرارات قابلة للتنفيذ الفوري والطعن خلال 7 أيام' },
+        { label: 'المحكمة المختصة', value: 'محكمة التمييز الاتحادية — هيئة الأحوال الشخصية' }
+      ],
+      criminal: [
+        { label: 'مدة تمييز قرارات الجنح والجنايات', value: '30 يوماً من اليوم التالي لصدور الحكم الوجاهي أو تبلغ الغيابي' },
+        { label: 'تمييز قرارات قاضي التحقيق', value: '30 يوماً أمام محكمة الجنايات بصفتها التمييزية' },
+        { label: 'ملاحظة مهمة', value: 'الأحكام الصادرة بالإعدام أو السجن المؤبد تُرسل للتمييز تلقائياً إضافة لطعن الدفاع' }
+      ],
+      admin: [
+        { label: 'مدة التظلم الإداري الإلزامي', value: '30 يوماً من تاريخ التبلغ بالأمر الإداري أو العقوبة' },
+        { label: 'إقامة الدعوى بعد التظلم', value: '60 يوماً من تاريخ رد التظلم أو انتهاء مدة البت به' },
+        { label: 'تمييز قرار القضاء الإداري', value: '30 يوماً أمام المحكمة الإدارية العليا في مجلس الدولة' }
+      ]
+    };
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => t.classList.remove('show'), 3200);
+    }
+
+    function escapeHtml(str) {
+      if (str === null || str === undefined) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    async function loadSiteData() {
+      // 1. Check local edits saved by Admin in this browser
+      const localRaw = localStorage.getItem(STORAGE_KEY);
+      if (localRaw) {
+        try {
+          siteData = JSON.parse(localRaw);
+          renderAll();
+          return;
+        } catch (e) {}
+      }
+      // 2. Fetch live data.json (works on GitHub Pages)
+      try {
+        const res = await fetch('data.json?v=' + Date.now(), { cache: 'no-store' });
+        if (res.ok) {
+          const remote = await res.json();
+          if (remote && remote.settings) {
+            siteData = remote;
+          }
+        }
+      } catch (e) {
+        // Fallback to embedded DEFAULT_DATA automatically
+      }
+      renderAll();
+    }
+
+    function saveLocalData() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(siteData));
+      renderAll();
+    }
+
+    function renderAll() {
+      const s = siteData.settings || DEFAULT_DATA.settings;
+      const waClean = (s.whatsapp || '9647711449905').replace(/[^0-9]/g, '');
+      const phoneDisplay = s.phone || '+9647711449905';
+
+      document.getElementById('navLawyerName').textContent = s.lawyerName;
+      document.getElementById('heroLawyerName').textContent = s.lawyerName;
+      document.getElementById('portraitName').textContent = s.lawyerName;
+      document.getElementById('contactLawyerName').textContent = s.lawyerName;
+      document.getElementById('footerLawyerName').textContent = s.lawyerName;
+      document.getElementById('copyLawyerName').textContent = s.lawyerName;
+      document.getElementById('heroBadge').textContent = s.titleBadge;
+      document.getElementById('heroSubtitle').textContent = s.heroSubtitle;
+      document.getElementById('aboutTextDisplay').textContent = s.aboutText;
+      document.getElementById('contactLocation').textContent = s.location;
+      document.getElementById('contactHours').textContent = s.workingHours;
+
+      document.getElementById('heroPortraitImg').src = s.heroImage || 'images/lawyer-hero.jpg';
+      document.getElementById('contactThumbImg').src = s.heroImage || 'images/lawyer-hero.jpg';
+      document.getElementById('aboutPortraitImg').src = s.aboutImage || 'images/lawyer-about.jpg';
+
+      document.getElementById('statCases').textContent = s.stats?.cases || '+650';
+      document.getElementById('statExp').textContent = s.stats?.experience || '+10';
+      document.getElementById('statConsult').textContent = s.stats?.consultations || '+1800';
+      document.getElementById('statCommit').textContent = s.stats?.commitment || '100%';
+
+      // Phone & WhatsApp links
+      ['heroPhoneText', 'contactPhoneLink', 'footerPhone'].forEach(id => {
+        const el = document.getElementById(id);
+        el.textContent = phoneDisplay;
+        el.href = 'tel:' + phoneDisplay;
+      });
+      ['heroCallBtn', 'contactCallDirect', 'fabCall'].forEach(id => {
+        document.getElementById(id).href = 'tel:' + phoneDisplay;
+      });
+      const waBase = 'https://wa.me/' + waClean;
+      ['heroWaBtn', 'contactWaDirect', 'footerWa', 'fabWa'].forEach(id => {
+        document.getElementById(id).href = waBase;
+      });
+      document.getElementById('portraitWaBtn').href = waBase + '?text=' + encodeURIComponent('السلام عليكم ' + s.lawyerName + '، أرغب باستشارة قانونية وتوكيلكم في قضية.');
+
+      renderTicker();
+      renderLawFilters();
+      renderLaws();
+      renderArticles();
+      renderNews();
+      renderVideos();
+      renderGallery();
+    }
+
+    function renderTicker() {
+      const wrap = document.getElementById('tickerItems');
+      const items = (siteData.news || []).map(n => `
+        <span class="ticker-item" onclick="document.getElementById('news').scrollIntoView({behavior:'smooth'})">
+          <i class="fa-solid fa-gavel"></i>
+          <strong>${escapeHtml(n.tag)}:</strong> ${escapeHtml(n.title)}
+        </span>
+      `).join('');
+      wrap.innerHTML = items || '<span class="ticker-item">مرحباً بكم في الموقع الرسمي للمحامي علي كاضم لفتة</span>';
+    }
+
+    function renderLawFilters() {
+      const cats = ['الكل', ...new Set((siteData.laws || []).map(l => l.category))];
+      const el = document.getElementById('lawFilters');
+      el.innerHTML = cats.map(c => `
+        <button class="pill ${c === currentLawFilter ? 'active' : ''}" onclick="setLawFilter('${escapeHtml(c)}')">${escapeHtml(c)}</button>
+      `).join('');
+    }
+
+    function setLawFilter(cat) {
+      currentLawFilter = cat;
+      renderLawFilters();
+      renderLaws();
+    }
+
+    function renderLaws() {
+      const q = (document.getElementById('lawSearch').value || '').trim().toLowerCase();
+      const filtered = (siteData.laws || []).filter(l => {
+        const matchCat = currentLawFilter === 'الكل' || l.category === currentLawFilter;
+        const text = (l.lawName + ' ' + l.article + ' ' + l.summary + ' ' + l.advice + ' ' + l.category).toLowerCase();
+        return matchCat && (!q || text.includes(q));
+      });
+      const grid = document.getElementById('lawsGrid');
+      if (!filtered.length) {
+        grid.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:30px;color:var(--text-muted);">لا توجد مواد مطابقة لبحثك حالياً.</div>';
+        return;
+      }
+      const waClean = (siteData.settings?.whatsapp || '9647711449905').replace(/[^0-9]/g, '');
+      grid.innerHTML = filtered.map(l => `
+        <article class="law-card">
+          <div class="law-meta">
+            <span class="law-cat">${escapeHtml(l.category)}</span>
+            <span class="law-source"><i class="fa-solid fa-book"></i> ${escapeHtml(l.lawName)}</span>
+          </div>
+          <h3>${escapeHtml(l.article)}</h3>
+          <p>${escapeHtml(l.summary)}</p>
+          <div class="law-advice">
+            <strong><i class="fa-solid fa-lightbulb"></i> نصيحة المحامي:</strong> ${escapeHtml(l.advice)}
+          </div>
+          <div style="margin-top:4px;">
+            <a href="https://wa.me/${waClean}?text=${encodeURIComponent('السلام عليكم، لدي استفسار قانوني حول: ' + l.article)}" target="_blank" rel="noopener" class="card-link">
+              <i class="fa-brands fa-whatsapp"></i> استشر المحامي حول هذه المادة
+            </a>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function renderArticles() {
+      const grid = document.getElementById('articlesGrid');
+      grid.innerHTML = (siteData.articles || []).map(a => `
+        <article class="article-card">
+          <div class="article-thumb">
+            <img src="${escapeHtml(a.image || 'images/lawyer-hero.jpg')}" alt="${escapeHtml(a.title)}" />
+            <span class="article-badge">${escapeHtml(a.category)}</span>
+          </div>
+          <div class="article-body">
+            <div class="article-meta">
+              <span><i class="fa-regular fa-calendar"></i> ${escapeHtml(a.date)}</span>
+              <span><i class="fa-regular fa-clock"></i> ${escapeHtml(a.readTime || '3 دقائق')}</span>
+            </div>
+            <h3>${escapeHtml(a.title)}</h3>
+            <p>${escapeHtml(a.summary)}</p>
+            <button type="button" class="btn-sm btn-primary" onclick="openArticle('${a.id}')" style="align-self:flex-start;padding:8px 15px;">
+              قراءة الموضوع كاملاً <i class="fa-solid fa-arrow-left"></i>
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function openArticle(id) {
+      const a = (siteData.articles || []).find(x => x.id === id);
+      if (!a) return;
+      const waClean = (siteData.settings?.whatsapp || '9647711449905').replace(/[^0-9]/g, '');
+      document.getElementById('readerTitle').textContent = a.title;
+      document.getElementById('readerBody').innerHTML = `
+        <img src="${escapeHtml(a.image || 'images/lawyer-hero.jpg')}" alt="${escapeHtml(a.title)}" style="width:100%;max-height:340px;object-fit:cover;object-position:center 25%;border-radius:14px;margin-bottom:18px;" />
+        <div style="display:flex;gap:14px;flex-wrap:wrap;margin-bottom:16px;font-size:13px;color:var(--text-muted);">
+          <span class="law-cat">${escapeHtml(a.category)}</span>
+          <span><i class="fa-regular fa-calendar"></i> ${escapeHtml(a.date)}</span>
+          <span><i class="fa-solid fa-user-tie"></i> ${escapeHtml(siteData.settings.lawyerName)}</span>
+        </div>
+        <div style="white-space:pre-line;font-size:15.5px;line-height:2;color:#242E47;">${escapeHtml(a.content)}</div>
+        <div style="margin-top:24px;padding-top:18px;border-top:1px solid var(--border-light);display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;">
+          <a href="https://wa.me/${waClean}?text=${encodeURIComponent('السلام عليكم، قرأت مقالكم: ' + a.title + ' وأرغب باستشارة قانونية.')}" target="_blank" rel="noopener" class="btn btn-whatsapp">
+            <i class="fa-brands fa-whatsapp"></i> استشر المحامي حول هذا الموضوع
+          </a>
+          <button class="btn-sm btn-primary" onclick="closeModal('readerModal')">إغلاق</button>
+        </div>
+      `;
+      openModal('readerModal');
+    }
+
+    function renderNews() {
+      const grid = document.getElementById('newsGrid');
+      grid.innerHTML = (siteData.news || []).map(n => `
+        <div class="news-card">
+          <div class="news-date-box">
+            <i class="fa-regular fa-calendar-days" style="display:block;font-size:17px;margin-bottom:4px;"></i>
+            ${escapeHtml(n.date)}
+          </div>
+          <div>
+            <span class="news-tag">${escapeHtml(n.tag)}</span>
+            <h3 style="font-size:16.5px;color:var(--navy-900);margin-bottom:6px;">${escapeHtml(n.title)}</h3>
+            <p style="font-size:13.8px;color:var(--text-muted);">${escapeHtml(n.summary)}</p>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderVideos() {
+      const grid = document.getElementById('videosGrid');
+      grid.innerHTML = (siteData.videos || []).map(v => `
+        <article class="article-card" style="cursor:pointer;" onclick="openVideo('${v.id}')">
+          <div class="article-thumb">
+            <img src="${escapeHtml(v.thumbnail || 'images/lawyer-hero.jpg')}" alt="${escapeHtml(v.title)}" />
+            <div class="video-play-btn"><span><i class="fa-solid fa-play"></i></span></div>
+            <span class="article-badge">${escapeHtml(v.category)}</span>
+            <span class="video-duration">${escapeHtml(v.duration || '03:00')}</span>
+          </div>
+          <div class="article-body">
+            <h3 style="font-size:15.5px;">${escapeHtml(v.title)}</h3>
+            <p style="font-size:13.2px;margin-bottom:0;">${escapeHtml(v.description)}</p>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function toEmbedUrl(url) {
+      if (!url) return '';
+      const ytMatch = url.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/shorts\/)([A-Za-z0-9_-]{6,})/);
+      if (ytMatch) return 'https://www.youtube.com/embed/' + ytMatch[1];
+      return url;
+    }
+
+    function openVideo(id) {
+      const v = (siteData.videos || []).find(x => x.id === id);
+      if (!v) return;
+      document.getElementById('readerTitle').textContent = v.title;
+      const waClean = (siteData.settings?.whatsapp || '9647711449905').replace(/[^0-9]/g, '');
+      let mediaHtml = '';
+      if (v.url && v.url.trim()) {
+        const u = v.url.trim();
+        if (u.endsWith('.mp4') || u.endsWith('.webm')) {
+          mediaHtml = `<video controls style="width:100%;border-radius:14px;background:#000;max-height:420px;"><source src="${escapeHtml(u)}" /></video>`;
+        } else if (u.includes('youtube.com') || u.includes('youtu.be')) {
+          mediaHtml = `<iframe src="${escapeHtml(toEmbedUrl(u))}" style="width:100%;height:380px;border:none;border-radius:14px;" allowfullscreen></iframe>`;
+        } else {
+          mediaHtml = `<div style="text-align:center;padding:24px;background:#F4F6FB;border-radius:14px;"><a href="${escapeHtml(u)}" target="_blank" rel="noopener" class="btn btn-gold"><i class="fa-solid fa-up-right-from-square"></i> فتح الفيديو في نافذة خارجية</a></div>`;
+        }
+      } else {
+        mediaHtml = `
+          <div style="position:relative;border-radius:14px;overflow:hidden;background:var(--navy-900);padding:34px 24px;text-align:center;color:#fff;">
+            <i class="fa-solid fa-video" style="font-size:44px;color:var(--gold-400);margin-bottom:12px;"></i>
+            <h4 style="margin-bottom:8px;">ملخص الإرشاد المرئي جاهز — يمكنك إضافة رابط يوتيوب أو MP4 من لوحة التحكم</h4>
+            <p style="color:#CBD5E9;font-size:14px;max-width:520px;margin:0 auto;">${escapeHtml(v.description)}</p>
+          </div>
+        `;
+      }
+      document.getElementById('readerBody').innerHTML = `
+        ${mediaHtml}
+        <p style="margin-top:16px;font-size:15px;color:#334155;">${escapeHtml(v.description)}</p>
+        <div style="margin-top:18px;">
+          <a href="https://wa.me/${waClean}?text=${encodeURIComponent('السلام عليكم، شاهدت موضوع الفيديو: ' + v.title + ' وأود الاستفسار.')}" target="_blank" rel="noopener" class="btn btn-whatsapp">
+            <i class="fa-brands fa-whatsapp"></i> استشارة حول هذا الموضوع
+          </a>
+        </div>
+      `;
+      openModal('readerModal');
+    }
+
+    function renderGallery() {
+      const grid = document.getElementById('galleryGrid');
+      grid.innerHTML = (siteData.gallery || []).map(g => `
+        <div class="gallery-item" onclick="openLightbox('${g.id}')">
+          <img src="${escapeHtml(g.image)}" alt="${escapeHtml(g.title)}" />
+          <div class="gallery-cap">
+            <strong>${escapeHtml(g.title)}</strong>
+            <small>${escapeHtml(g.caption || g.category)}</small>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function openLightbox(id) {
+      const g = (siteData.gallery || []).find(x => x.id === id);
+      if (!g) return;
+      document.getElementById('readerTitle').textContent = g.title;
+      document.getElementById('readerBody').innerHTML = `
+        <img src="${escapeHtml(g.image)}" alt="${escapeHtml(g.title)}" style="width:100%;max-height:68vh;object-fit:contain;border-radius:14px;background:#070C1B;" />
+        <p style="margin-top:14px;text-align:center;color:var(--text-muted);font-weight:600;">${escapeHtml(g.caption || '')}</p>
+      `;
+      openModal('readerModal');
+    }
+
+    function preselectCase(val) {
+      const sel = document.getElementById('cType');
+      if (sel) sel.value = val;
+    }
+
+    function renderDeadlines(key) {
+      const list = DEADLINES_DATA[key] || DEADLINES_DATA.civil;
+      document.getElementById('deadlineResult').innerHTML = list.map(item => `
+        <div class="tool-stat">
+          <small>${item.label}</small>
+          <strong>${item.value}</strong>
+        </div>
+      `).join('');
+    }
+
+    function openModal(id) {
+      document.getElementById(id).classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeModal(id) {
+      document.getElementById(id).classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    // ================= ADMIN PANEL LOGIC =================
+    function getCredentials() {
+      const saved = localStorage.getItem(AUTH_KEY);
+      if (saved) {
+        try { return JSON.parse(saved); } catch (e) {}
+      }
+      return { user: 'admin', pass: 'Ali@777' };
+    }
+
+    document.getElementById('openAdminBtn').addEventListener('click', () => {
+      if (isAdminLoggedIn) {
+        openModal('adminModal');
+        renderAdminTab();
+      } else {
+        document.getElementById('loginErr').style.display = 'none';
+        document.getElementById('loginUser').value = '';
+        document.getElementById('loginPass').value = '';
+        openModal('loginModal');
+      }
+    });
+
+    document.getElementById('adminLoginForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const u = document.getElementById('loginUser').value.trim();
+      const p = document.getElementById('loginPass').value;
+      const creds = getCredentials();
+      if (u === creds.user && p === creds.pass) {
+        isAdminLoggedIn = true;
+        closeModal('loginModal');
+        openModal('adminModal');
+        renderAdminTab();
+        showToast('تم تسجيل الدخول إلى لوحة التحكم بنجاح');
+      } else {
+        const err = document.getElementById('loginErr');
+        err.textContent = 'اسم المستخدم أو كلمة المرور غير صحيحة.';
+        err.style.display = 'block';
+      }
+    });
+
+    document.getElementById('adminTabs').addEventListener('click', (e) => {
+      const btn = e.target.closest('.admin-tab');
+      if (!btn) return;
+      document.querySelectorAll('.admin-tab').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      currentAdminTab = btn.dataset.tab;
+      renderAdminTab();
+    });
+
+    // Compress uploaded image into lightweight base64 JPEG
+    function compressImageFile(file, maxW = 900) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = ev => {
+          const img = new Image();
+          img.onload = () => {
+            const scale = Math.min(1, maxW / img.width);
+            const c = document.createElement('canvas');
+            c.width = Math.round(img.width * scale);
+            c.height = Math.round(img.height * scale);
+            c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+            resolve(c.toDataURL('image/jpeg', 0.82));
+          };
+          img.onerror = reject;
+          img.src = ev.target.result;
+        };
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    function renderAdminTab() {
+      const box = document.getElementById('adminTabContent');
+      if (currentAdminTab === 'articles') {
+        box.innerHTML = `
+          <form id="addArticleForm" style="background:#F7F9FD;padding:18px;border-radius:14px;border:1px solid var(--border-light);margin-bottom:20px;">
+            <h4 style="margin-bottom:12px;color:var(--navy-900);">إضافة موضوع / مقال قانوني جديد</h4>
+            <div class="form-grid">
+              <div class="form-group"><label>عنوان الموضوع *</label><input id="naTitle" required placeholder="عنوان المقال القانوني" /></div>
+              <div class="form-group"><label>التصنيف *</label><input id="naCat" required value="توعية قانونية" /></div>
+              <div class="form-group"><label>رابط صورة (اختياري)</label><input id="naImgUrl" placeholder="images/lawyer-hero.jpg أو رابط صورة" /></div>
+              <div class="form-group"><label>أو رفع صورة من جهازك</label><input type="file" id="naImgFile" accept="image/*" /></div>
+              <div class="form-group full"><label>ملخص قصير *</label><input id="naSummary" required placeholder="ملخص يجذب القارئ..." /></div>
+              <div class="form-group full"><label>النص الكامل للموضوع *</label><textarea id="naContent" rows="4" required placeholder="اكتب تفاصيل الموضوع القانوني هنا..."></textarea></div>
+            </div>
+            <button type="submit" class="btn btn-gold" style="margin-top:12px;padding:10px 20px;font-size:14px;"><i class="fa-solid fa-plus"></i> نشر الموضوع</button>
+          </form>
+          <h4 style="margin-bottom:10px;">المواضيع الحالية (${siteData.articles.length})</h4>
+          ${siteData.articles.map(a => `
+            <div class="admin-list-item">
+              <div><strong>${escapeHtml(a.title)}</strong><div style="font-size:12px;color:var(--text-muted);">${escapeHtml(a.category)} — ${escapeHtml(a.date)}</div></div>
+              <button class="btn-sm btn-danger" onclick="deleteItem('articles','${a.id}')"><i class="fa-solid fa-trash"></i> حذف</button>
+            </div>
+          `).join('')}
+        `;
+        document.getElementById('addArticleForm').onsubmit = async (e) => {
+          e.preventDefault();
+          let img = document.getElementById('naImgUrl').value.trim() || 'images/lawyer-hero.jpg';
+          const f = document.getElementById('naImgFile').files[0];
+          if (f) img = await compressImageFile(f);
+          siteData.articles.unshift({
+            id: 'a' + Date.now(),
+            title: document.getElementById('naTitle').value.trim(),
+            category: document.getElementById('naCat').value.trim(),
+            date: new Date().toISOString().slice(0, 10),
+            readTime: '3 دقائق',
+            image: img,
+            summary: document.getElementById('naSummary').value.trim(),
+            content: document.getElementById('naContent').value.trim()
+          });
+          saveLocalData();
+          renderAdminTab();
+          showToast('تمت إضافة الموضوع بنجاح');
+        };
+      } else if (currentAdminTab === 'news') {
+        box.innerHTML = `
+          <form id="addNewsForm" style="background:#F7F9FD;padding:18px;border-radius:14px;border:1px solid var(--border-light);margin-bottom:20px;">
+            <h4 style="margin-bottom:12px;color:var(--navy-900);">إضافة خبر أو تنبيه قانوني جديد</h4>
+            <div class="form-grid">
+              <div class="form-group"><label>عنوان الخبر *</label><input id="nnTitle" required /></div>
+              <div class="form-group"><label>التصنيف *</label><input id="nnTag" required value="خبر قانوني" /></div>
+              <div class="form-group full"><label>التفاصيل *</label><textarea id="nnSummary" rows="3" required></textarea></div>
+            </div>
+            <button type="submit" class="btn btn-gold" style="margin-top:12px;padding:10px 20px;font-size:14px;"><i class="fa-solid fa-plus"></i> إضافة الخبر</button>
+          </form>
+          <h4 style="margin-bottom:10px;">الأخبار الحالية (${siteData.news.length})</h4>
+          ${siteData.news.map(n => `
+            <div class="admin-list-item">
+              <div><strong>${escapeHtml(n.title)}</strong><div style="font-size:12px;color:var(--text-muted);">${escapeHtml(n.tag)} — ${escapeHtml(n.date)}</div></div>
+              <button class="btn-sm btn-danger" onclick="deleteItem('news','${n.id}')"><i class="fa-solid fa-trash"></i> حذف</button>
+            </div>
+          `).join('')}
+        `;
+        document.getElementById('addNewsForm').onsubmit = (e) => {
+          e.preventDefault();
+          siteData.news.unshift({
+            id: 'n' + Date.now(),
+            title: document.getElementById('nnTitle').value.trim(),
+            tag: document.getElementById('nnTag').value.trim(),
+            date: new Date().toISOString().slice(0, 10),
+            summary: document.getElementById('nnSummary').value.trim()
+          });
+          saveLocalData();
+          renderAdminTab();
+          showToast('تمت إضافة الخبر بنجاح');
+        };
+      } else if (currentAdminTab === 'laws') {
+        box.innerHTML = `
+          <form id="addLawForm" style="background:#F7F9FD;padding:18px;border-radius:14px;border:1px solid var(--border-light);margin-bottom:20px;">
+            <h4 style="margin-bottom:12px;color:var(--navy-900);">إضافة مادة قانونية أو حكم قضائي</h4>
+            <div class="form-grid">
+              <div class="form-group"><label>التصنيف *</label><input id="nlCat" required placeholder="جنائي / أحوال شخصية / مدني وعقاري..." /></div>
+              <div class="form-group"><label>اسم القانون *</label><input id="nlLaw" required placeholder="قانون العقوبات العراقي..." /></div>
+              <div class="form-group full"><label>رقم المادة وعنوانها *</label><input id="nlArt" required placeholder="المادة ... — ..." /></div>
+              <div class="form-group full"><label>الشرح القانوني *</label><textarea id="nlSum" rows="3" required></textarea></div>
+              <div class="form-group full"><label>نصيحة المحامي العملية *</label><textarea id="nlAdv" rows="2" required></textarea></div>
+            </div>
+            <button type="submit" class="btn btn-gold" style="margin-top:12px;padding:10px 20px;font-size:14px;"><i class="fa-solid fa-plus"></i> إضافة للقانون</button>
+          </form>
+          <h4 style="margin-bottom:10px;">المواد القانونية الحالية (${siteData.laws.length})</h4>
+          ${siteData.laws.map(l => `
+            <div class="admin-list-item">
+              <div><strong>${escapeHtml(l.article)}</strong><div style="font-size:12px;color:var(--text-muted);">${escapeHtml(l.lawName)} (${escapeHtml(l.category)})</div></div>
+              <button class="btn-sm btn-danger" onclick="deleteItem('laws','${l.id}')"><i class="fa-solid fa-trash"></i> حذف</button>
+            </div>
+          `).join('')}
+        `;
+        document.getElementById('addLawForm').onsubmit = (e) => {
+          e.preventDefault();
+          siteData.laws.unshift({
+            id: 'l' + Date.now(),
+            category: document.getElementById('nlCat').value.trim(),
+            lawName: document.getElementById('nlLaw').value.trim(),
+            article: document.getElementById('nlArt').value.trim(),
+            summary: document.getElementById('nlSum').value.trim(),
+            advice: document.getElementById('nlAdv').value.trim()
+          });
+          saveLocalData();
+          renderAdminTab();
+          showToast('تمت إضافة المادة القانونية بنجاح');
+        };
+      } else if (currentAdminTab === 'gallery') {
+        box.innerHTML = `
+          <form id="addGalleryForm" style="background:#F7F9FD;padding:18px;border-radius:14px;border:1px solid var(--border-light);margin-bottom:20px;">
+            <h4 style="margin-bottom:12px;color:var(--navy-900);">إضافة صورة جديدة للمعرض</h4>
+            <div class="form-grid">
+              <div class="form-group"><label>عنوان الصورة *</label><input id="ngTitle" required /></div>
+              <div class="form-group"><label>الوصف المختصر</label><input id="ngCap" placeholder="مثلاً: حضور مرافعة في محكمة..." /></div>
+              <div class="form-group"><label>رابط الصورة (اختياري)</label><input id="ngUrl" placeholder="https://..." /></div>
+              <div class="form-group"><label>أو رفع صورة من جهازك</label><input type="file" id="ngFile" accept="image/*" /></div>
+            </div>
+            <button type="submit" class="btn btn-gold" style="margin-top:12px;padding:10px 20px;font-size:14px;"><i class="fa-solid fa-plus"></i> إضافة الصورة</button>
+          </form>
+          <h4 style="margin-bottom:10px;">الصور الحالية (${siteData.gallery.length})</h4>
+          ${siteData.gallery.map(g => `
+            <div class="admin-list-item">
+              <div style="display:flex;align-items:center;gap:10px;">
+                <img src="${escapeHtml(g.image)}" style="width:48px;height:48px;object-fit:cover;border-radius:8px;" />
+                <div><strong>${escapeHtml(g.title)}</strong><div style="font-size:12px;color:var(--text-muted);">${escapeHtml(g.caption || '')}</div></div>
+              </div>
+              <button class="btn-sm btn-danger" onclick="deleteItem('gallery','${g.id}')"><i class="fa-solid fa-trash"></i> حذف</button>
+            </div>
+          `).join('')}
+        `;
+        document.getElementById('addGalleryForm').onsubmit = async (e) => {
+          e.preventDefault();
+          let img = document.getElementById('ngUrl').value.trim();
+          const f = document.getElementById('ngFile').files[0];
+          if (f) img = await compressImageFile(f);
+          if (!img) { alert('يرجى رفع صورة أو إدخال رابط صورة'); return; }
+          siteData.gallery.unshift({
+            id: 'g' + Date.now(),
+            title: document.getElementById('ngTitle').value.trim(),
+            category: 'المكتب',
+            caption: document.getElementById('ngCap').value.trim(),
+            image: img
+          });
+          saveLocalData();
+          renderAdminTab();
+          showToast('تمت إضافة الصورة للمعرض');
+        };
+      } else if (currentAdminTab === 'videos') {
+        box.innerHTML = `
+          <form id="addVideoForm" style="background:#F7F9FD;padding:18px;border-radius:14px;border:1px solid var(--border-light);margin-bottom:20px;">
+            <h4 style="margin-bottom:12px;color:var(--navy-900);">إضافة فيديو قانوني جديد</h4>
+            <div class="form-grid">
+              <div class="form-group"><label>عنوان الفيديو *</label><input id="nvTitle" required /></div>
+              <div class="form-group"><label>التصنيف</label><input id="nvCat" value="توعية قانونية" /></div>
+              <div class="form-group"><label>رابط الفيديو (YouTube / MP4 / TikTok) *</label><input id="nvUrl" required placeholder="https://www.youtube.com/watch?v=..." /></div>
+              <div class="form-group"><label>المدة</label><input id="nvDur" value="03:30" /></div>
+              <div class="form-group full"><label>وصف الفيديو *</label><textarea id="nvDesc" rows="2" required></textarea></div>
+            </div>
+            <button type="submit" class="btn btn-gold" style="margin-top:12px;padding:10px 20px;font-size:14px;"><i class="fa-solid fa-plus"></i> إضافة الفيديو</button>
+          </form>
+          <h4 style="margin-bottom:10px;">الفيديوهات الحالية (${siteData.videos.length})</h4>
+          ${siteData.videos.map(v => `
+            <div class="admin-list-item">
+              <div><strong>${escapeHtml(v.title)}</strong><div style="font-size:12px;color:var(--text-muted);">${escapeHtml(v.category)} — ${escapeHtml(v.url || 'بدون رابط بعد')}</div></div>
+              <button class="btn-sm btn-danger" onclick="deleteItem('videos','${v.id}')"><i class="fa-solid fa-trash"></i> حذف</button>
+            </div>
+          `).join('')}
+        `;
+        document.getElementById('addVideoForm').onsubmit = (e) => {
+          e.preventDefault();
+          siteData.videos.unshift({
+            id: 'v' + Date.now(),
+            title: document.getElementById('nvTitle').value.trim(),
+            category: document.getElementById('nvCat').value.trim(),
+            url: document.getElementById('nvUrl').value.trim(),
+            duration: document.getElementById('nvDur').value.trim(),
+            thumbnail: 'images/lawyer-hero.jpg',
+            description: document.getElementById('nvDesc').value.trim()
+          });
+          saveLocalData();
+          renderAdminTab();
+          showToast('تمت إضافة الفيديو بنجاح');
+        };
+      } else if (currentAdminTab === 'settings') {
+        const s = siteData.settings;
+        box.innerHTML = `
+          <form id="settingsForm" style="background:#F7F9FD;padding:18px;border-radius:14px;border:1px solid var(--border-light);">
+            <h4 style="margin-bottom:14px;color:var(--navy-900);">تعديل بيانات المحامي والموقع</h4>
+            <div class="form-grid">
+              <div class="form-group"><label>اسم المحامي</label><input id="stName" value="${escapeHtml(s.lawyerName)}" /></div>
+              <div class="form-group"><label>رقم الهاتف (بصيغة دولية)</label><input id="stPhone" value="${escapeHtml(s.phone)}" /></div>
+              <div class="form-group full"><label>الشارة العلوية</label><input id="stBadge" value="${escapeHtml(s.titleBadge)}" /></div>
+              <div class="form-group full"><label>الوصف الرئيسي (الهيرو)</label><textarea id="stHero" rows="3">${escapeHtml(s.heroSubtitle)}</textarea></div>
+              <div class="form-group full"><label>نبذة عن المحامي</label><textarea id="stAbout" rows="4">${escapeHtml(s.aboutText)}</textarea></div>
+              <div class="form-group"><label>العنوان ونطاق العمل</label><input id="stLoc" value="${escapeHtml(s.location)}" /></div>
+              <div class="form-group"><label>ساعات العمل</label><input id="stHours" value="${escapeHtml(s.workingHours)}" /></div>
+              <div class="form-group"><label>تغيير صورة الواجهة الرئيسية</label><input type="file" id="stHeroFile" accept="image/*" /></div>
+              <div class="form-group"><label>تغيير صورة قسم (عن المحامي)</label><input type="file" id="stAboutFile" accept="image/*" /></div>
+            </div>
+            <button type="submit" class="btn btn-gold" style="margin-top:14px;"><i class="fa-solid fa-floppy-disk"></i> حفظ الإعدادات</button>
+          </form>
+        `;
+        document.getElementById('settingsForm').onsubmit = async (e) => {
+          e.preventDefault();
+          siteData.settings.lawyerName = document.getElementById('stName').value.trim();
+          siteData.settings.phone = document.getElementById('stPhone').value.trim();
+          siteData.settings.whatsapp = siteData.settings.phone.replace(/[^0-9]/g, '');
+          siteData.settings.titleBadge = document.getElementById('stBadge').value.trim();
+          siteData.settings.heroSubtitle = document.getElementById('stHero').value.trim();
+          siteData.settings.aboutText = document.getElementById('stAbout').value.trim();
+          siteData.settings.location = document.getElementById('stLoc').value.trim();
+          siteData.settings.workingHours = document.getElementById('stHours').value.trim();
+          const hf = document.getElementById('stHeroFile').files[0];
+          if (hf) siteData.settings.heroImage = await compressImageFile(hf, 1000);
+          const af = document.getElementById('stAboutFile').files[0];
+          if (af) siteData.settings.aboutImage = await compressImageFile(af, 1000);
+          saveLocalData();
+          showToast('تم حفظ إعدادات الموقع بنجاح');
+        };
+      } else if (currentAdminTab === 'publish') {
+        const gh = JSON.parse(localStorage.getItem(GH_KEY) || '{}');
+        box.innerHTML = `
+          <div style="background:#FFFBF0;border:1px solid #F2DFB0;padding:16px;border-radius:14px;margin-bottom:18px;font-size:13.8px;">
+            <strong><i class="fa-solid fa-circle-info"></i> كيف تظهر تعديلاتك لكل زوار الموقع على GitHub Pages؟</strong><br/>
+            التعديلات تُحفظ فوراً على جهازك للمعاينة. لنشرها لجميع الزوار لديك طريقتان:
+            <br/>1) <strong>الطريقة السهلة:</strong> اضغط زر <b>«تحميل data.json»</b> بالأعلى وارفعه بدلاً من الملف القديم في مستودع GitHub.
+            <br/>2) <strong>النشر التلقائي بضغطة زر:</strong> أدخل بيانات مستودعك ورمز GitHub Token بالأسفل ليتم تحديث الموقع أونلاين تلقائياً.
+          </div>
+
+          <form id="ghSyncForm" style="background:#F7F9FD;padding:18px;border-radius:14px;border:1px solid var(--border-light);margin-bottom:18px;">
+            <h4 style="margin-bottom:12px;">النشر المباشر إلى GitHub (اختياري)</h4>
+            <div class="form-grid">
+              <div class="form-group"><label>اسم حساب GitHub (Username)</label><input id="ghOwner" value="${escapeHtml(gh.owner || '')}" placeholder="مثلاً: raiis1" /></div>
+              <div class="form-group"><label>اسم المستودع (Repository)</label><input id="ghRepo" value="${escapeHtml(gh.repo || '')}" placeholder="مثلاً: lawyer-ali" /></div>
+              <div class="form-group"><label>الفرع (Branch)</label><input id="ghBranch" value="${escapeHtml(gh.branch || 'main')}" /></div>
+              <div class="form-group"><label>GitHub Personal Access Token</label><input type="password" id="ghToken" value="${escapeHtml(gh.token || '')}" placeholder="ghp_xxxxxxxxxxxx" /></div>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;">
+              <button type="submit" class="btn btn-gold" style="padding:10px 18px;font-size:14px;"><i class="fa-brands fa-github"></i> نشر التعديلات الآن إلى الموقع</button>
+              <button type="button" class="btn-sm btn-primary" onclick="downloadDataJson()"><i class="fa-solid fa-download"></i> تحميل data.json يدوياً</button>
+              <button type="button" class="btn-sm btn-danger" onclick="resetToDefault()"><i class="fa-solid fa-rotate-left"></i> استعادة النسخة الأصلية</button>
+            </div>
+          </form>
+
+          <form id="passChangeForm" style="background:#F7F9FD;padding:18px;border-radius:14px;border:1px solid var(--border-light);">
+            <h4 style="margin-bottom:12px;">تغيير اسم المستخدم وكلمة المرور للوحة التحكم</h4>
+            <div class="form-grid">
+              <div class="form-group"><label>اسم المستخدم الجديد</label><input id="newUser" value="${escapeHtml(getCredentials().user)}" required /></div>
+              <div class="form-group"><label>كلمة المرور الجديدة</label><input type="password" id="newPass" required placeholder="أدخل كلمة مرور قوية" /></div>
+            </div>
+            <button type="submit" class="btn-sm btn-primary" style="margin-top:12px;padding:9px 16px;">تحديث بيانات الدخول</button>
+          </form>
+        `;
+
+        document.getElementById('ghSyncForm').onsubmit = async (e) => {
+          e.preventDefault();
+          const cfg = {
+            owner: document.getElementById('ghOwner').value.trim(),
+            repo: document.getElementById('ghRepo').value.trim(),
+            branch: document.getElementById('ghBranch').value.trim() || 'main',
+            token: document.getElementById('ghToken').value.trim()
+          };
+          localStorage.setItem(GH_KEY, JSON.stringify(cfg));
+          if (!cfg.owner || !cfg.repo || !cfg.token) {
+            showToast('يرجى إدخال اسم الحساب والمستودع والـ Token');
+            return;
+          }
+          await pushDataToGitHub(cfg);
+        };
+
+        document.getElementById('passChangeForm').onsubmit = (e) => {
+          e.preventDefault();
+          const u = document.getElementById('newUser').value.trim();
+          const p = document.getElementById('newPass').value;
+          if (u && p.length >= 4) {
+            localStorage.setItem(AUTH_KEY, JSON.stringify({ user: u, pass: p }));
+            showToast('تم تحديث بيانات الدخول على هذا المتصفح');
+          }
+        };
+      }
+    }
+
+    function deleteItem(section, id) {
+      if (!confirm('هل أنت متأكد من حذف هذا العنصر؟')) return;
+      siteData[section] = (siteData[section] || []).filter(x => x.id !== id);
+      saveLocalData();
+      renderAdminTab();
+      showToast('تم الحذف بنجاح');
+    }
+
+    function downloadDataJson() {
+      const blob = new Blob([JSON.stringify(siteData, null, 2)], { type: 'application/json;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'data.json';
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('تم تحميل data.json — ارفعه على GitHub لتحديث الموقع للجميع');
+    }
+
+    function resetToDefault() {
+      if (!confirm('استعادة المحتوى الافتراضي الأصلي وحذف التعديلات المحلية؟')) return;
+      localStorage.removeItem(STORAGE_KEY);
+      siteData = JSON.parse(JSON.stringify(DEFAULT_DATA));
+      renderAll();
+      renderAdminTab();
+      showToast('تمت استعادة البيانات الأصلية');
+    }
+
+    async function pushDataToGitHub(cfg) {
+      try {
+        showToast('جارٍ النشر إلى GitHub...');
+        const apiUrl = `https://api.github.com/repos/${cfg.owner}/${cfg.repo}/contents/data.json`;
+        let sha = undefined;
+        const getRes = await fetch(apiUrl + `?ref=${cfg.branch}`, {
+          headers: { 'Authorization': 'Bearer ' + cfg.token, 'Accept': 'application/vnd.github+json' }
+        });
+        if (getRes.ok) {
+          const existing = await getRes.json();
+          sha = existing.sha;
+        }
+        const jsonStr = JSON.stringify(siteData, null, 2);
+        const bytes = new TextEncoder().encode(jsonStr);
+        let bin = '';
+        bytes.forEach(b => bin += String.fromCharCode(b));
+        const b64 = btoa(bin);
+
+        const putRes = await fetch(apiUrl, {
+          method: 'PUT',
+          headers: {
+            'Authorization': 'Bearer ' + cfg.token,
+            'Accept': 'application/vnd.github+json',
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify({
+            message: 'تحديث محتوى موقع المحامي من لوحة التحكم',
+            content: b64,
+            branch: cfg.branch,
+            sha: sha
+          })
+        });
+        if (putRes.ok) {
+          showToast('تم النشر بنجاح! سيتحدث الموقع خلال دقيقة واحدة.');
+        } else {
+          const err = await putRes.json();
+          showToast('فشل النشر: ' + (err.message || 'تأكد من صلاحية التوكن'));
+        }
+      } catch (e) {
+        showToast('تعذر الاتصال بـ GitHub، استخدم زر تحميل data.json');
+      }
+    }
+
+    // ================= EVENTS & INIT =================
+    document.getElementById('menuToggle').addEventListener('click', () => {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+    document.querySelectorAll('#navLinks a').forEach(a => {
+      a.addEventListener('click', () => document.getElementById('navLinks').classList.remove('open'));
+    });
+
+    document.getElementById('lawSearch').addEventListener('input', renderLaws);
+
+    document.getElementById('deadlineTabs').addEventListener('click', (e) => {
+      const b = e.target.closest('.tool-tab');
+      if (!b) return;
+      document.querySelectorAll('.tool-tab').forEach(x => x.classList.remove('active'));
+      b.classList.add('active');
+      renderDeadlines(b.dataset.key);
+    });
+
+    document.querySelectorAll('.faq-q').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.parentElement.classList.toggle('open');
+      });
+    });
+
+    document.getElementById('caseForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('cName').value.trim();
+      const phone = document.getElementById('cPhone').value.trim();
+      const type = document.getElementById('cType').value;
+      const city = document.getElementById('cCity').value.trim() || 'غير محددة';
+      const urgency = document.getElementById('cUrgency').value;
+      const details = document.getElementById('cDetails').value.trim();
+      const waClean = (siteData.settings?.whatsapp || '9647711449905').replace(/[^0-9]/g, '');
+
+      const msg =
+        `السلام عليكم أستاذ علي كاضم لفتة ⚖️\n` +
+        `طلب استشارة / استلام دعوى عبر الموقع الرسمي:\n` +
+        `━━━━━━━━━━━━━━\n` +
+        `👤 الاسم: ${name}\n` +
+        `📱 الهاتف: ${phone}\n` +
+        `⚖️ نوع القضية: ${type}\n` +
+        `📍 المحافظة/المحكمة: ${city}\n` +
+        `🚨 الاستعجال: ${urgency}\n` +
+        `📝 ملخص القضية:\n${details}`;
+
+      window.open(`https://wa.me/${waClean}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+      showToast('تم تجهيز رسالتك وفتح واتساب المحامي مباشرة');
+    });
+
+    // Close modals on backdrop click
+    ['readerModal', 'loginModal', 'adminModal'].forEach(id => {
+      document.getElementById(id).addEventListener('click', (e) => {
+        if (e.target.id === id) closeModal(id);
+      });
+    });
+
+    document.getElementById('yearNow').textContent = new Date().getFullYear();
+    renderDeadlines('civil');
+    loadSiteData();
+  </script>
+</body>
+</html>
